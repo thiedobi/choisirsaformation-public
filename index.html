@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ChoisirSaFormation · Site web bientôt en ligne</title>
+<meta name="description" content="ChoisirSaFormation, l’orientation supérieure au Sénégal. Site web bientôt en ligne.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#F6F4EE">
+<link rel="icon" type="image/svg+xml" href="favicon.svg?v=20261211b">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png?v=20261211b">
+<link rel="apple-touch-icon" sizes="180x180" href="favicon-180.png?v=20261211b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --p2-paper:#F6F4EE;   /* fond du site ChoisirSaFormation */
+    --p2-ink:#000000;
+    --p2-gray:#6E6E6E;
+    --p2-emer:#347454;
+    --marge:clamp(24px,8vw,120px);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{
+    font-family:Poppins,system-ui,-apple-system,sans-serif;
+    background:var(--p2-paper);color:var(--p2-ink);
+    min-height:100dvh;display:flex;flex-direction:column;
+    -webkit-font-smoothing:antialiased;overflow-x:hidden;
+  }
+  main{flex:1;display:flex;align-items:center;padding-top:clamp(120px,22vh,220px)}
+  .scene{position:relative;width:100%;padding-left:var(--marge)}
+  h1{
+    position:relative;z-index:1;display:inline-block;
+    font-size:clamp(38px,5.4vw,92px);font-weight:600;
+    line-height:1.08;letter-spacing:-.03em;
+  }
+  h1 span{color:var(--p2-emer)}
+  br.mob{display:none}
+  .trait{position:absolute;left:var(--marge);right:0;overflow:hidden;pointer-events:none}
+  .trait path{fill:none;stroke:var(--p2-ink);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+  .entete{position:absolute;top:clamp(24px,5vh,48px);left:var(--marge);line-height:0}
+  .entete img{display:block;height:56px;width:auto}
+  footer{padding:0 var(--marge) 24px;font-size:12.5px;color:var(--p2-gray)}
+  @media (max-width:719px){
+    br.mob{display:inline}
+    .trait path{stroke-width:2.4}
+    .entete img{height:44px}
+  }
+</style>
+</head>
+<body>
+
+<header class="entete"><img src="logo-vertical.svg" alt="ChoisirSaFormation" width="973" height="266"></header>
+
+<main>
+  <div class="scene" id="scene">
+    <h1 id="titre">Site web<br>bientôt<br class="mob"> en ligne<span>.</span></h1>
+    <svg class="trait" id="trait" role="img" aria-label="Trait ondulé qui dessine les silhouettes de monuments du Sénégal et d’Afrique, en défilement">
+      <defs>
+        <linearGradient id="fondu" gradientUnits="userSpaceOnUse">
+          <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+          <stop offset="1" stop-color="#fff" stop-opacity="1"/>
+        </linearGradient>
+        <mask id="masque" maskUnits="userSpaceOnUse"><rect id="masqueRect" fill="url(#fondu)"/></mask>
+      </defs>
+      <path id="vague"/>
+      <path id="base"/>
+      <g mask="url(#masque)"><g id="defile"><path id="silhouettes"/></g></g>
+    </svg>
+  </div>
+</main>
+
+<footer>© 2026 ChoisirSaFormation</footer>
+
+<script>
+(function(){
+  const scene = document.getElementById('scene');
+  const titre = document.getElementById('titre');
+  const svg = document.getElementById('trait');
+  const vague = document.getElementById('vague');
+  const baseEl = document.getElementById('base');
+  const defile = document.getElementById('defile');
+  const silhouettes = document.getElementById('silhouettes');
+  const fondu = document.getElementById('fondu');
+  const masqueRect = document.getElementById('masqueRect');
+  const reduit = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* Silhouettes : points (x, hauteur au-dessus de la ligne de base), hauteur max ≈ 200.
+     [ 'Q', cx, ch, x, h ] = courbe ; [x, h] = segment droit. */
+  const MONUMENTS = {
+    touba: { l: 200, pts: [ [20,0],[20,90],[27,106],[34,90],[34,40],[50,40], ['Q',55,78,92,80], [92,170],[100,194],[108,170],[108,80], ['Q',145,78,150,40], [166,40],[166,90],[173,106],[180,90],[180,0],[200,0] ] },
+    baobab: { l: 150, pts: [ [30,0], ['Q',44,48,48,82], [18,96],[6,104],[10,110],[24,104],[30,116],[36,114],[38,102],[54,96],[58,120],[64,120],[64,100],[74,98],[84,100],[86,122],[92,122],[96,96],[112,102],[114,114],[120,116],[124,104],[138,110],[144,104],[132,96],[102,82], ['Q',106,48,120,0], [150,0] ] },
+    phare: { l: 150, pts: [ ['Q',30,22,62,32], [66,100],[63,100],[63,118],[60,118],[75,136],[90,118],[87,118],[87,100],[84,100],[88,32], ['Q',120,22,150,0] ] },
+    pont: { l: 192, pts: [ ['Q',32,44,64,0], ['Q',96,44,128,0], ['Q',160,44,192,0] ] },
+    djenne: { l: 210, pts: [ [10,0],[10,60],[30,60],[32,112], ['Q',42,126,52,112], [54,60],[80,60],[82,130], ['Q',95,148,108,130], [110,60],[136,60],[138,112], ['Q',148,126,158,112], [160,60],[190,60],[190,0],[210,0] ] },
+    pyramides: { l: 230, pts: [ [20,0],[95,100],[146,32],[176,66],[226,0],[230,0] ] }
+  };
+  const ORDRE = ['touba','baobab','phare','pont','djenne','pyramides'];
+
+  let s = 1, longueurCycle = 0, decalage = 0, x0 = 0, dernierT = 0, vitesse = 0;
+
+  // Une séquence complète de monuments, à partir de x, sur la ligne de base
+  function sequence(x, base){
+    let d = '';
+    const ecart = 36 * s;
+    for (const nom of ORDRE) {
+      const m = MONUMENTS[nom];
+      x += ecart; d += ' L' + x + ' ' + base;
+      for (const p of m.pts) {
+        if (p[0] === 'Q') d += ' Q' + (x + p[1] * s) + ' ' + (base - p[2] * s) + ' ' + (x + p[3] * s) + ' ' + (base - p[4] * s);
+        else d += ' L' + (x + p[0] * s) + ' ' + (base - p[1] * s);
+      }
+      x += m.l * s;
+    }
+    return { d, x };
+  }
+
+  function construire(){
+    const marge = parseFloat(getComputedStyle(scene).paddingLeft);
+    const largeur = scene.clientWidth - marge;
+    const rTitre = titre.getBoundingClientRect();
+    const rScene = scene.getBoundingClientRect();
+    const etroit = largeur < 560;
+
+    // Monuments plus hauts que le titre : ils dépassent au-dessus du texte
+    const sousTexte = etroit ? 16 : 22;
+    const hMonuments = Math.max(rTitre.height * 1.55, etroit ? 190 : 260);
+    const base = hMonuments + 8;
+    const hauteur = base + 18;           // marge sous la ligne pour le creux de la vague
+    s = (hMonuments - 6) / 200;
+    vitesse = etroit ? 42 : 60;                          // pixels par seconde
+
+    svg.style.top = ((rTitre.bottom - rScene.top) + sousTexte - base) + 'px';
+    svg.style.height = hauteur + 'px';
+    svg.setAttribute('viewBox', '0 0 ' + largeur + ' ' + hauteur);
+
+    // 1. Vague sous le texte
+    x0 = rTitre.width + (etroit ? 14 : 34);
+    const demiOnde = etroit ? 28 : 44, amp = etroit ? 4.5 : 6;
+    let d = 'M0 ' + base, x = 0, signe = -1;
+    while (x + demiOnde <= x0) {
+      d += ' Q' + (x + demiOnde / 2) + ' ' + (base + signe * amp * 2) + ' ' + (x + demiOnde) + ' ' + base;
+      x += demiOnde; signe = -signe;
+    }
+    d += ' L' + x0 + ' ' + base;
+    vague.setAttribute('d', d);
+
+    // 2. Ligne de base fixe, de la fin de la vague jusqu'au bord droit
+    baseEl.setAttribute('d', 'M' + x0 + ' ' + base + ' L' + largeur + ' ' + base);
+
+    // 3. Silhouettes en défilement : la séquence est répétée pour couvrir la largeur
+    let tout = 'M0 ' + base, xs = 0, premier = null;
+    while (xs < (largeur - x0) * 2 + 400 || premier === null) {
+      const r = sequence(xs, base);
+      tout += r.d;
+      if (premier === null) premier = r.x;
+      xs = r.x;
+    }
+    longueurCycle = premier;
+    silhouettes.setAttribute('d', tout);
+
+    // Fondu à gauche : les monuments apparaissent en sortant de la vague
+    const fonduL = etroit ? 26 : 60;
+    fondu.setAttribute('x1', x0); fondu.setAttribute('x2', x0 + fonduL);
+    masqueRect.setAttribute('x', x0); masqueRect.setAttribute('y', 0);
+    masqueRect.setAttribute('width', largeur - x0); masqueRect.setAttribute('height', hauteur);
+
+    placer();
+  }
+
+  function placer(){
+    defile.setAttribute('transform', 'translate(' + (x0 - decalage) + ' 0)');
+  }
+
+  function boucle(t){
+    if (!dernierT) dernierT = t;
+    const dt = Math.min(.05, (t - dernierT) / 1000);
+    dernierT = t;
+    decalage = (decalage + vitesse * dt) % longueurCycle;
+    placer();
+    requestAnimationFrame(boucle);
+  }
+
+  function animerVague(){
+    if (reduit) return;
+    const L = vague.getTotalLength();
+    vague.style.strokeDasharray = L;
+    vague.style.strokeDashoffset = L;
+    vague.getBoundingClientRect();
+    vague.style.transition = 'stroke-dashoffset 1.4s cubic-bezier(.45,.05,.25,1)';
+    vague.style.strokeDashoffset = 0;
+    vague.addEventListener('transitionend', () => { vague.style.strokeDasharray = 'none'; }, { once: true });
+  }
+
+  let minuterie;
+  addEventListener('resize', () => {
+    clearTimeout(minuterie);
+    minuterie = setTimeout(construire, 120);
+  });
+  document.addEventListener('visibilitychange', () => { dernierT = 0; });
+
+  const demarrer = () => {
+    construire();
+    animerVague();
+    if (!reduit) requestAnimationFrame(boucle);
+  };
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(demarrer); else demarrer();
+})();
+</script>
+</body>
+</html>
