@@ -76,3 +76,6 @@ html body:not(#a#b) .csf-sg a{display:block;padding:10px 18px;font-size:15px;fon
 html body:not(#a#b) .csf-sg a b{font-weight:600;color:#234D38}
 html body:not(#a#b) .csf-sg a:hover,html body:not(#a#b) .csf-sg a.on{background:#E7F3ED}
 @media (min-width:1024px){.p2-hsearch .csf-sg{left:auto;width:340px}}
+
+/* ---------- Mobile : loupe blanche dans le bouton des barres de recherche (effacée par le dégradé) ---------- */
+@media (max-width:719px){html body .p2-hero .p2-searchbar.p2-searchbar button.p2-btn.p2-btn-emer,html body .p2-hero .p2-searchbar.p2-searchbar button.p2-btn,html body .mk form.mk-mrech.mk-mrech button.clarte-ct-submit{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.8-3.8'/%3E%3C/svg%3E") center/22px no-repeat,linear-gradient(135deg,#2F5A41 0%,#1A3024 100%)!important}}
