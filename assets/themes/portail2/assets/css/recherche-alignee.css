@@ -1,0 +1,53 @@
+/* Page Formations : barre de recherche alignée sur la grille des formations.
+   Ajouté le 11/12/2026. Pour revenir en arrière : supprimer ce fichier
+   et sa ligne de chargement dans functions.php. */
+
+/* Mêmes dimensions que la zone résultats (colonne filtres 284 px + espace 44 px) */
+body .p2-frm-hero{padding-left:0;padding-right:0}
+body .p2-frm-hero > .p2-wrap,
+body .clarte-frm-layout{
+  box-sizing:border-box;
+  max-width:1248px;
+  margin-left:auto;margin-right:auto;
+  padding-left:24px;padding-right:24px;
+}
+body .p2-frm-hero .clarte-searchbar{
+  width:100%;max-width:none;
+  margin-left:0;margin-right:0;
+  box-sizing:border-box;
+}
+body .p2-frm-hero .p2-frm-sugg{justify-content:flex-start;text-align:left}
+
+/* Ordinateur : la barre occupe exactement la colonne des formations */
+@media (min-width:901px){
+  body .clarte-frm-layout{grid-template-columns:284px minmax(0,1fr);column-gap:44px}
+  body .p2-frm-hero > .p2-wrap{
+    display:grid;
+    grid-template-columns:284px minmax(0,1fr);
+    column-gap:44px;
+  }
+  body .p2-frm-hero > .p2-wrap > *{grid-column:2;min-width:0}
+}
+
+/* Tablette et téléphone : une seule colonne, même marge que les formations */
+@media (max-width:900px){
+  body .p2-frm-hero > .p2-wrap{display:block}
+}
+@media (max-width:719px){
+  body .p2-frm-hero .p2-frm-sugg{flex-wrap:wrap;row-gap:8px}
+}
+
+/* Barre de recherche mise en avant (11/12/2026) : plus grande + contour vert au clic */
+body .p2-frm-hero{padding-top:36px;padding-bottom:20px}
+body .p2-frm-hero .clarte-searchbar{min-height:64px;padding:8px 8px 8px 58px;align-items:center;transition:border-color .15s,box-shadow .15s}
+body .p2-frm-hero .clarte-searchbar__icon{left:22px;color:#347454}
+body .p2-frm-hero .clarte-searchbar__icon svg{width:22px;height:22px}
+body .p2-frm-hero .clarte-searchbar input{font-size:17px}
+body .p2-frm-hero .clarte-searchbar button{height:48px;padding:0 32px;font-size:15px}
+body .p2-frm-hero .clarte-searchbar:focus-within{border-color:#347454;box-shadow:0 0 0 4px rgba(52,116,84,.16)}
+
+@media (max-width:719px){
+  body .p2-frm-hero .clarte-searchbar{min-height:0;padding:10px;gap:8px}
+  body .p2-frm-hero .clarte-searchbar input{padding:12px 8px;font-size:16px}
+  body .p2-frm-hero .clarte-searchbar button{width:100%;height:50px}
+}

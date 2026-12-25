@@ -1,0 +1,56 @@
+/* Blog ChoisirSaFormation — blocs d'article (11/12/2026) */
+
+.clarte-article__body .p2-chapo,.editor-styles-wrapper .p2-chapo{font-size:1.12em;line-height:1.6;color:var(--p2-ink,#122033);font-weight:500;margin:0 0 24px}
+.clarte-article__body .p2-cadrage,.editor-styles-wrapper .p2-cadrage{border-left:3px solid var(--p2-emer,#347454);padding-left:14px;color:var(--p2-ink,#122033)}
+
+/* Ce qu'il faut retenir (déjà stylé dans portail2.css, compléments) */
+.p2-tldr{background:var(--p2-emer-pale,#EAF3EE);border:1px solid var(--p2-emer-pale,#EAF3EE);border-radius:14px;padding:20px 24px;margin:0 0 28px}
+.p2-tldr .p2-tldr__title{font-size:14px;font-weight:600;color:var(--p2-emer-d,#2B5F45);text-transform:uppercase;letter-spacing:.04em;margin:0 0 10px}
+.p2-tldr ul{margin:0;padding-left:20px}
+
+/* Sommaire (Easy Table of Contents) */
+.clarte-article__body #ez-toc-container{background:#fff;border:1px solid #E6EBF2;border-radius:14px;padding:16px 20px;margin:0 0 28px;box-shadow:none;width:100%;box-sizing:border-box}
+.clarte-article__body #ez-toc-container .ez-toc-title{font-weight:600;color:var(--p2-ink,#122033)}
+.clarte-article__body #ez-toc-container a{font-weight:500}
+
+/* Bon à savoir */
+.p2-callout{background:#FFF8EB;border:1px solid #F3E2BF;border-radius:14px;padding:18px 22px;margin:28px 0}
+.p2-callout .p2-callout__title{font-weight:600;color:#8A5A00;margin:0 0 6px}
+.p2-callout p:last-child{margin-bottom:0}
+
+/* Tableaux : défilement horizontal sur mobile */
+.clarte-article__body .p2-table{margin:24px 0;overflow-x:auto;-webkit-overflow-scrolling:touch}
+.p2-table table{width:100%;min-width:480px;border-collapse:collapse;font-size:15px}
+.p2-table th{background:var(--p2-emer-pale,#EAF3EE);color:var(--p2-ink,#122033);font-weight:600;text-align:left}
+.p2-table th,.p2-table td{border:1px solid #E6EBF2;padding:10px 12px;vertical-align:top}
+.p2-table tbody tr:nth-child(even) td{background:#FBFCFE}
+.p2-table figcaption{font-size:13px;color:#5C6B82;margin-top:6px}
+
+/* FAQ */
+.p2-faq{margin:32px 0}
+.p2-faq details{border:1px solid #E6EBF2;border-radius:12px;padding:0 18px;margin:0 0 10px;background:#fff}
+.p2-faq summary{cursor:pointer;font-weight:600;color:var(--p2-ink,#122033);padding:14px 0;list-style:none;position:relative;padding-right:28px}
+.p2-faq summary::-webkit-details-marker{display:none}
+.p2-faq summary::after{content:"+";position:absolute;right:0;top:12px;font-size:20px;color:var(--p2-emer,#347454)}
+.p2-faq details[open] summary::after{content:"–"}
+.p2-faq details p{margin:0 0 14px}
+
+/* Sources et glossaire */
+.p2-sources,.p2-glossaire{margin:32px 0;font-size:15px}
+.p2-sources li,.p2-glossaire li{margin-bottom:6px}
+
+/* CTA final */
+.p2-cta{background:var(--p2-emer,#347454);border-radius:16px;padding:24px;margin:36px 0 12px;text-align:center}
+.p2-cta .p2-cta__text{color:#fff;font-weight:500;font-size:17px;margin:0 0 14px}
+.p2-cta .wp-block-buttons{justify-content:center}
+.p2-cta .wp-block-button__link{background:#fff;color:var(--p2-emer-d,#2B5F45);border-radius:999px;font-weight:600;padding:12px 26px;text-decoration:none}
+
+@media (max-width:640px){
+	.p2-tldr,.p2-callout{padding:16px 18px}
+	.p2-cta{padding:20px 16px}
+}
+
+/* Sommaire : 5 lignes puis bouton */
+#ez-toc-container.p2-toc-short:not(.p2-toc-open) .p2-toc-extra{display:none}
+#ez-toc-container .p2-toc-more{display:inline-flex;align-items:center;gap:6px;margin-top:10px;padding:8px 16px;border:1px solid var(--p2-emer,#347454);border-radius:999px !important;background:#fff;color:var(--p2-emer-d,#2B5F45);font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+#ez-toc-container .p2-toc-more:hover{background:var(--p2-emer-pale,#E0F0E8)}

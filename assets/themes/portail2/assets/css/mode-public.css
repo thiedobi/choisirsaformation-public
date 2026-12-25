@@ -1,0 +1,162 @@
+/* Pages Formations et Écoles en mode public — inc/mode-site.php (24/12/2026)
+   Le style vient des blocs communs (Accueil, À propos, Contact). Ici : seulement la mise en place. */
+.mk{color:#000;background:#fff}
+.mk h1,.mk h2,.mk h3,.mk p{margin-block-end:0}
+.mk .clarte-ab-hero h1{margin-top:0;letter-spacing:-.01em}
+.mk .mk-band{padding:72px 0;background:#fff}
+.mk .mk-band.mk-beige{background:#F6F4EE}
+.mk .mk-beige:last-child{box-shadow:0 24px 0 #F6F4EE}
+.mk .p2-sec-title,.mk .clarte-ab-h2,.mk .clarte-ab-cta h2{font-weight:500;line-height:1.2;margin-top:0}
+.mk .p2-sec-title,.mk .clarte-ab-h2{color:#000}
+.mk .p2-sec-head{margin-bottom:24px}
+.mk .p2-dcell h3,.mk .p2-feat h3,.mk .clarte-ab-val h3{font-weight:600;color:#000;margin-top:0}
+.mk .p2-dcell h3{padding-right:20px;line-height:1.3}
+.mk .mk-p{font-size:14px;line-height:1.6;color:#2b2b2b;margin:0}
+
+/* Étiquette « Référencement en cours » : après le titre et le texte (même style que les étiquettes d'À propos) */
+.mk .mk-chip{display:inline-block;background:#E7F3ED;color:#234D38;font-size:12px;font-weight:600;line-height:1.6;padding:5px 14px;margin-top:24px}
+
+/* Grille des 16 domaines : 4 colonnes, traits complets */
+@media (min-width:1001px){
+ .mk .mk-dgrid{grid-template-columns:repeat(4,1fr)}
+ .mk .mk-dgrid .p2-dcell{padding:24px;border-right:1px solid var(--p2-hair-d);border-bottom:1px solid var(--p2-hair-d)}
+ .mk .mk-dgrid .p2-dcell:nth-child(4n){border-right:none}
+ .mk .mk-dgrid .p2-dcell:nth-last-child(-n+4){border-bottom:none}
+}
+
+/* Barre e-mail */
+.mk .mk-alerte{position:relative;max-width:640px;margin:24px auto 0}
+.mk .mk-bar{display:flex;align-items:stretch;background:#fff;border:1px solid var(--p2-hair-d,#E0E0E0);padding:6px}
+.mk .mk-bar input{box-sizing:border-box;flex:1;min-width:0;border:0;outline:0;background:none;box-shadow:none;font-family:inherit;font-size:14px;color:#000;padding:10px 16px}
+.mk .mk-bar input[name=prenom]{flex:.6;border-right:1px solid var(--p2-hair-d,#E0E0E0)}
+.mk .mk-bar:focus-within{border-color:#347454}
+.mk .mk-bar .clarte-ct-submit{margin:0;padding:12px 24px;font-size:14.5px;font-weight:600;white-space:nowrap;justify-content:center}
+.mk .clarte-form-msg{margin-top:14px;padding:12px 14px}
+
+/* Écoles */
+.mk .mk-two{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.mk .mk-two>*{min-width:0}
+.mk .p2-feats{margin-top:16px}
+.mk .p2-feat p{margin-top:4px}
+.mk .clarte-ct-panel h2{margin-top:0;font-weight:600;color:#000}
+.mk .clarte-ct-panel .psub{margin-top:12px}
+/* Bas de page : un seul fond vert (annonce comparateur) */
+.mk .mk-band.mk-vert{background:linear-gradient(160deg,#3A6149 0%,#1F3529 100%)}
+.mk .mk-vert:last-child{box-shadow:0 24px 0 #1F3529}
+.mk .mk-vert h2.clarte-ab-h2,.mk .mk-soon h2{color:#fff!important;text-align:center}
+.mk .mk-soon{text-align:center}
+.mk .mk-soon h2{margin:0}
+.mk .mk-soon>p{font-size:14px;line-height:1.6;max-width:640px;margin:16px auto 0;color:#D6EBE0!important}
+
+@media (max-width:860px){.mk .mk-two{grid-template-columns:1fr;gap:36px}}
+@media (max-width:719px){
+ .mk .mk-dgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .mk .mk-dgrid .p2-dcell{padding:16px 14px}
+ .mk .mk-dgrid .p2-dcell h3{padding-right:0}
+ .mk .mk-dgrid .p2-ne{display:none}
+}
+@media (max-width:640px){
+ .mk .mk-band{padding:52px 0}
+ .mk .mk-bar{flex-wrap:wrap}
+ .mk .mk-bar input,.mk .mk-bar input[name=prenom]{flex:1 0 100%;border-right:0;font-size:16px}
+ .mk .mk-bar input[name=prenom]{border-bottom:1px solid var(--p2-hair-d,#E0E0E0)}
+ .mk .mk-bar .clarte-ct-submit{width:100%;min-height:48px}
+}
+
+/* Formations : partie Métiers */
+.mk .p2-sec-head .mk-p{margin-top:8px}
+.mk .mk-mets{margin-top:20px}
+.mk .mk-met{display:flex;flex-direction:column;align-items:flex-start;text-decoration:none;color:inherit;transition:border-color .2s}
+.mk .mk-met:hover,.mk .mk-met:focus-visible{border-color:#347454}
+.mk .mk-met-d{font-size:12px;line-height:1.4;color:#234D38;margin-bottom:8px}
+.mk .mk-met .mk-chip{margin-top:auto}
+.mk .mk-met p{margin-bottom:16px}
+.mk .mk-h3{font-size:17px;font-weight:600;color:#000;margin:40px 0 0}
+.mk .mk-nivs{display:grid;grid-template-columns:repeat(4,1fr);margin-top:16px;border:1px solid var(--p2-hair-d,#E0E0E0);background:#fff}
+.mk .mk-nivs a{display:flex;flex-direction:column;gap:4px;padding:20px 24px;text-decoration:none;color:#000;border-right:1px solid var(--p2-hair-d,#E0E0E0)}
+.mk .mk-nivs a:last-child{border-right:0}
+.mk .mk-nivs a:hover b{color:#347454}
+.mk .mk-nivs b{font-size:15.5px;font-weight:600;line-height:1.3}
+.mk .mk-nivs span{font-size:12.5px;color:#6E6E6E}
+@media (max-width:1000px){
+ .mk .mk-nivs{grid-template-columns:1fr 1fr}
+ .mk .mk-nivs a:nth-child(2n){border-right:0}
+ .mk .mk-nivs a:nth-child(-n+2){border-bottom:1px solid var(--p2-hair-d,#E0E0E0)}
+}
+@media (max-width:640px){.mk .mk-nivs a{padding:16px 14px}.mk .mk-mets{gap:12px}}
+
+/* Symbole du logo en transparence, à droite du fond vert */
+.mk .mk-band.mk-vert{position:relative;overflow:hidden}
+.mk .mk-vert::after{content:"";position:absolute;right:-90px;bottom:-60px;width:480px;height:480px;background:url(https://choisirsaformation.com/assets/themes/portail2/assets/img/symbole.svg) no-repeat center/contain;filter:brightness(0) invert(1);opacity:.07;pointer-events:none}
+.mk .mk-vert>.p2-wrap{position:relative;z-index:1}
+@media (max-width:640px){.mk .mk-vert::after{width:280px;height:280px;right:-70px;bottom:-40px}}
+
+/* --- Optimisation mobile Formations et Écoles (24/12/2026) --- */
+@media (max-width:719px){
+ /* Haut de page et rubriques : espaces réduits */
+ .mk .clarte-ab-hero{padding-top:32px!important;padding-bottom:36px!important}
+ .mk .clarte-ab-hero h1{font-size:26px;line-height:1.2}
+ .mk .clarte-ab-hero>p{font-size:14.5px;line-height:1.55}
+ .mk .mk-band{padding:40px 0}
+ .mk .p2-sec-head{margin-bottom:18px}
+ /* 16 domaines : cases plus basses */
+ .mk .mk-dgrid .p2-dcell{padding:12px}
+ .mk .mk-dgrid .p2-dcell h3{font-size:14px;overflow-wrap:break-word}
+ .mk .mk-dgrid .p2-count{margin-top:4px}
+ /* Recherche de métier : une seule ligne, bouton loupe */
+ .mk .mk-mrech{flex-wrap:nowrap}
+ .mk .mk-mrech input{flex:1 1 auto;min-width:0}
+ .mk .mk-mrech .clarte-ct-submit{flex:none;width:48px;height:48px;min-height:48px;padding:0;font-size:0;background:#347454 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.8-3.8'/%3E%3C/svg%3E") center/22px no-repeat}
+ /* Métiers : cartes courtes (domaine, métier, niveau) */
+ .mk .mk-mets{gap:8px;margin-top:16px}
+ .mk .mk-met{padding:12px 14px}
+ .mk .mk-met p{display:none}
+ .mk .mk-met-d{margin-bottom:2px}
+ .mk .mk-met .mk-chip{margin-top:8px;padding:2px 10px}
+ .mk .mk-h3{margin-top:28px}
+ .mk .mk-nivs{margin-top:12px}
+ .mk .mk-nivs a{padding:12px}
+ /* Écoles : titre décollé de la liste, formulaire plus large */
+ .mk .mk-two{gap:24px}
+ .mk .mk-two .p2-sec-title{margin-bottom:12px}
+ .mk .clarte-ct-card{padding:18px 16px}
+ .mk .clarte-ct-panel h2{font-size:18px}
+ .mk .clarte-ct-panel .clarte-ct-submit{width:100%;justify-content:center}
+ .mk .clarte-ct-panel .psub{text-align:center}
+ /* Annonce verte : titre plus petit, collée au pied de page */
+ .mk .mk-soon h2.clarte-ab-h2{font-size:22px;line-height:1.25}
+ .mk .mk-vert:last-child{box-shadow:none}
+ .wp-site-blocks:has(.mk-vert)>footer{margin-block-start:0}
+}
+
+/* Page Écoles : texte à gauche, formulaire (présentation Contact) à droite (24/12/2026). */
+.mk .mk-ec-two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,600px);gap:48px;align-items:start;box-sizing:border-box}
+.mk .mk-ec-form .clarte-ct-card{margin:0}
+.mk .mk-ec-infos{display:flex;flex-direction:column;gap:30px}
+.mk .mk-ec-b h2{font-size:20px;line-height:1.3;margin:0 0 8px}
+.mk .mk-ec-b p{font-size:15.5px;line-height:1.7;margin:0;color:#333}
+@media (max-width:999px){
+ .mk .mk-ec-two{grid-template-columns:minmax(0,1fr);gap:32px}
+ .mk .mk-ec-form{order:-1}
+}
+.mk .mk-ec-blanc{background:#fff}
+
+/* Page Écoles : chiffres clés, aperçu de fiche, questions, contact (24/12/2026). */
+.mk .mk-ec-chif{display:flex;flex-wrap:wrap;justify-content:center;gap:20px 64px;margin-top:40px}
+.mk .mk-ec-chif b{display:block;font-size:30px;font-weight:500;color:#234D38;line-height:1.2}
+.mk .mk-ec-chif span{font-size:13px;color:#555}
+.mk .mk-ec-plus{max-width:680px;margin:0 auto;box-sizing:border-box}
+.mk .mk-ec-ex{background:#fff;border:1px solid #E0E0E0;padding:32px;margin-top:28px}
+.mk .mk-ec-ex ul{list-style:none;margin:16px 0 0;padding:0}
+.mk .mk-ec-ex li{padding:12px 0;border-top:1px solid #EAEAE5;font-size:15px;color:#555}
+.mk .mk-ec-q{padding:24px 0;border-bottom:1px solid #DCDCD5}
+.mk .mk-ec-q p{margin:0;font-size:15px;color:#333}
+.mk .mk-ec-contact{box-sizing:border-box}
+.mk .mk-ec-contact p{font-size:15px;margin:0}
+.mk .mk-ec-contact a{color:#234D38;overflow-wrap:anywhere}
+@media (max-width:999px){.mk .mk-ec-plus{grid-template-columns:minmax(0,1fr);gap:48px}}
+@media (max-width:719px){.mk .mk-ec-chif{justify-content:flex-start;gap:20px 32px;margin-top:28px}.mk .mk-ec-chif b{font-size:24px}.mk .mk-ec-ex{padding:20px}}
+
+.mk a.mk-ec-ex{display:block;color:inherit;text-decoration:none}
+.mk a.mk-ec-ex:hover{border-color:#347454}
+.mk .mk-ec-voir{display:inline-block;margin-top:20px;color:#234D38;font-weight:600;font-size:14px}

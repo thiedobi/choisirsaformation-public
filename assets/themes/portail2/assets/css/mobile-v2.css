@@ -1,0 +1,501 @@
+/*
+ * ChoisirSaFormation — optimisation mobile, 2e vague (10/11/2026).
+ * Chargé après mobile.css. Règles limitées aux tablettes (720–1023 px) et téléphones (≤ 719 px).
+ * Pour annuler : supprimer ce fichier ou retirer « inc/mobile-v2.php » dans functions.php.
+ */
+
+/* Titre lu par Google mais invisible (toutes tailles d'écran) */
+.p2m-sr {
+	position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px;
+	overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+.p2m-more, .p2m-xtra-btn, .p2m-cmp-btn, .p2m-hint-x, .p2m-etab-btn, .p2m-cbar { display: none; }
+
+/* ================= TABLETTE (720 – 1023 px) : l'en-tête ne déborde plus ================= */
+@media (min-width: 720px) and (max-width: 1023px) {
+	.p2-nav-cta { display: none !important; }
+	.p2-links { gap: 18px; }
+	.p2-links a { font-size: 13.5px; }
+	.p2-nav { position: relative; }
+	.p2-hsearch.open {
+		position: absolute; left: 12px; right: 12px; top: 100%; max-width: none;
+		background: #fff; border: 1px solid var(--p2-hair-d);
+		box-shadow: 0 12px 28px rgba(15,23,42,.12); z-index: 50;
+	}
+	.p2-hsearch.open input { width: 100%; flex: 1; }
+}
+
+/* ================= TÉLÉPHONE (≤ 719 px) ================= */
+@media (max-width: 719px) {
+
+	/* ---------- 1. Filtres : panneau qui monte du bas ---------- */
+	.clarte-filters {
+		top: auto; left: 0; right: 0; bottom: 0;
+		width: 100%; max-width: none; box-sizing: border-box; max-height: 86vh; max-height: 86dvh;
+		border-radius: 20px 20px 0 0; padding: 0 18px;
+		transform: translateY(105%);
+		transition: transform .32s cubic-bezier(.2,.8,.2,1);
+		box-shadow: 0 -12px 40px rgba(22,33,26,.22);
+		overscroll-behavior: contain;
+	}
+	body.p2-filters-open .clarte-filters { transform: none; }
+	.clarte-filters__head { position: sticky; top: 0; padding-top: 22px; }
+	.clarte-filters__head::before {
+		content: ""; position: absolute; top: 8px; left: 50%; width: 40px; height: 4px;
+		margin-left: -20px; border-radius: 4px; background: var(--p2-hair-d);
+	}
+	/* Bouton « Voir les X résultats » collé tout en bas, fond blanc dessous */
+	.p2-filters-apply {
+		position: sticky; bottom: 0; z-index: 3;
+		margin: 14px 0 0; border-radius: 12px; min-height: 52px; font-size: 16px;
+		box-shadow: 0 0 0 14px #fff, 0 14px 0 14px #fff;
+	}
+	.clarte-filters::after { content: ""; display: block; height: calc(14px + env(safe-area-inset-bottom, 0px)); }
+
+	/* Texte des cases plus lisible */
+	.clarte-filters .clarte-opt { padding: 11px 0; }
+	.clarte-filters .clarte-opt__label { font-size: 15px; }
+
+	/* Domaine : 6 premiers + « Voir plus » */
+	.clarte-opt.p2m-xtra { display: none !important; }
+	.p2m-xtra-btn {
+		display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0;
+		border: none; background: none; color: var(--p2-emer-d);
+		font: 500 14.5px/1.2 inherit; font-family: inherit; cursor: pointer;
+	}
+
+	/* Bouton « Comparer » dans les filtres */
+	.p2m-cmp-btn {
+		display: flex; align-items: center; justify-content: center; gap: 8px;
+		width: 100%; min-height: 48px; margin: 18px 0 0;
+		border: 1px solid var(--p2-hair-d); border-radius: 12px; background: var(--p2-white);
+		color: var(--p2-forest); font: 500 15px/1.2 inherit; font-family: inherit; cursor: pointer;
+	}
+	.p2m-cmp-btn svg { width: 18px; height: 18px; color: var(--p2-emer-d); }
+	.p2m-cmp-btn b { font-weight: 600; }
+
+	/* ---------- 2. Barre d'outils : tri court ---------- */
+	.p2-headtools { justify-content: flex-end; }
+	.p2-headtools .sort { flex: 0 1 auto; min-width: 0; margin-left: auto; }
+	.p2-headtools .clarte-select { width: auto; max-width: 118px; font-size: 14px; padding-right: 26px; text-overflow: ellipsis; }
+	/* Moins d'espace vide au-dessus de la recherche */
+	.clarte-frm-hero { margin-top: 0 !important; padding-top: 12px !important; }
+
+	/* ---------- 3. Bandeau comparateur : une fois, refermable ---------- */
+	.p2-cmp-hint { position: relative; padding-right: 44px; margin-bottom: 12px; }
+	.p2-cmp-hint.p2m-hint-off { display: none; }
+	.p2-cmp-hint.p2m-flash { animation: p2mFlash 1.2s ease; }
+	@keyframes p2mFlash { 0%,100% { box-shadow: none; } 30% { box-shadow: 0 0 0 4px rgba(52,116,84,.35); } }
+	.p2m-hint-x {
+		display: flex; align-items: center; justify-content: center;
+		position: absolute; top: 50%; right: 4px; width: 40px; height: 40px; margin-top: -20px;
+		border: none; background: none; color: var(--p2-forest); font-size: 22px; line-height: 1; cursor: pointer;
+	}
+
+	/* ---------- 4. Cartes formation compactes, logo à gauche ---------- */
+	.clarte-results__grid { gap: 10px; }
+	.clarte-results__grid .p2-rescard,
+	.clarte-results__grid.is-list .p2-rescard {
+		gap: 5px; padding: 14px 14px 12px 70px; box-sizing: border-box;
+	}
+	.clarte-results__grid .p2-rescard .p2-rc-logo {
+		display: flex; align-items: center; justify-content: center; overflow: hidden;
+		position: absolute; top: 14px; left: 14px; width: 44px; height: 44px;
+		border-radius: 10px; border: 1px solid var(--p2-hair); background: var(--p2-emer-pale);
+		box-shadow: none; margin: 0;
+	}
+	.clarte-results__grid .p2-rescard .p2-rc-logo .clarte-monogram {
+		font-size: 11px; font-weight: 600; letter-spacing: 0; color: var(--p2-emer-d);
+	}
+	.clarte-results__grid .p2-rescard .p2-rc-logo .clarte-logoimg {
+		position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain;
+		background: #fff; padding: 6px; box-sizing: border-box;
+	}
+	.clarte-results__grid .p2-rescard .p2-rc-title { font-size: 16px; line-height: 1.3; }
+	.clarte-results__grid .p2-rescard .p2-rc-school {
+		margin-top: 0; font-size: 12.5px; line-height: 1.35;
+		white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%;
+	}
+	/* Ville déplacée sur la ligne de l'école : étiquettes sur une seule ligne */
+	.clarte-results__grid .p2-rescard.p2m-ville .p2-rc-city { display: none; }
+	.clarte-results__grid .p2-rescard .p2-rc-city,
+	.clarte-results__grid .p2-rescard .p2-rc-icons > span,
+	.clarte-results__grid .p2-rescard .p2-rc-cert { margin-top: 4px; padding: 3px 8px; }
+	/* langue masquée : déjà affichée sur la fiche */
+	.clarte-results__grid .p2-rescard .p2-rc-icons > span:nth-child(n+5) { display: none; }
+	/* Ligne prix + boutons : pleine largeur, ne déborde plus */
+	.clarte-results__grid .p2-rescard .p2-rc-right,
+	.clarte-results__grid.is-list .p2-rescard .p2-rc-right {
+		box-sizing: border-box; flex: 0 0 calc(100% + 56px); width: calc(100% + 56px); max-width: none;
+		margin: 10px 0 0 -56px; padding: 10px 150px 0 0; min-height: 44px;
+	}
+	.clarte-results__grid .p2-rescard .p2-rc-price { font-size: 15px; white-space: nowrap; }
+	.clarte-results__grid .p2-rescard .p2-rc-go,
+	.clarte-results__grid .p2-rescard .p2-fav,
+	.clarte-results__grid .p2-rescard .p2-cmpbox { bottom: 12px; }
+
+	/* ---------- 5. Fiche formation ---------- */
+	/* Bug : le texte des sections dépassait de 20 px à droite */
+	.p2-ff-nav-layout { flex-wrap: wrap; }
+	.p2-ff-sections, .p2-ff-section { flex: 1 1 100%; width: 100%; max-width: 100%; min-width: 0; box-sizing: border-box; }
+	.p2-ff-section p, .p2-ff-section li { overflow-wrap: anywhere; }
+	.clarte-checkrow { max-width: 100%; box-sizing: border-box; }
+
+	/* Fil d'ariane sur une ligne qui glisse au doigt */
+	.clarte-bc {
+		display: block; white-space: nowrap; overflow-x: auto; overflow-y: hidden;
+		-webkit-overflow-scrolling: touch; scrollbar-width: none;
+		margin-right: -24px; padding-right: 40px;
+		-webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 40px), transparent);
+		mask-image: linear-gradient(90deg, #000 calc(100% - 40px), transparent);
+	}
+	.clarte-bc::-webkit-scrollbar { display: none; }
+	.clarte-bc a, .clarte-bc b { display: inline-block; }
+
+	/* Barre « Contacter » fixe en bas : prix à gauche, bouton à droite */
+	.p2m-cbar {
+		display: flex; flex-direction: column; justify-content: center;
+		position: fixed; left: 0; right: 0; bottom: 0; z-index: 49;
+		height: calc(68px + env(safe-area-inset-bottom, 0px));
+		padding: 0 16px env(safe-area-inset-bottom, 0px); box-sizing: border-box;
+		background: #fff; border-top: 1px solid var(--p2-hair-d);
+		box-shadow: 0 -6px 20px rgba(22,33,26,.06);
+		transition: transform .3s ease;
+	}
+	.p2m-cbar span { font-size: 11px; letter-spacing: .06em; text-transform: uppercase; color: var(--p2-gray); }
+	.p2m-cbar b { font-size: 16px; font-weight: 600; color: var(--p2-ink); white-space: nowrap; }
+	html.p2-cf-typing .p2m-cbar, html.p2-cf-lock .p2m-cbar { transform: translateY(110%); }
+	body.p2m-has-cbar .p2-cf-fab {
+		right: 12px; bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+		min-height: 48px; padding: 0 18px 0 14px; font-size: 14.5px;
+		box-shadow: none;
+	}
+	body.p2m-has-cbar .p2-cf-fab::after { display: none; }
+	body.p2m-has-cbar.p2-cf-on { padding-bottom: 76px; }
+
+	/* ---------- 6. Blog et Écoles : « Voir plus » ---------- */
+	.p2m-cut { display: none !important; }
+	.p2m-more {
+		display: block; width: 100%; min-height: 52px; margin: 18px 0 0;
+		border: 1px solid var(--p2-hair-d); border-radius: 12px; background: var(--p2-white);
+		color: var(--p2-forest); font: 500 15px/1.2 inherit; font-family: inherit; cursor: pointer;
+	}
+	.p2m-more[hidden] { display: none; }
+
+	/* ---------- 7. Accueil raccourci ---------- */
+	/* Photo + atouts : sans photo, atouts en 2 colonnes */
+	.p2-band .p2-intro { padding-top: 32px; padding-bottom: 32px; gap: 0; }
+	.p2-band .p2-intro-photo { display: none; }
+	.p2-band .p2-intro > *, .p2-feats, .p2-feats > *, .p2-feat > * { margin-block-start: 0 !important; }
+	.p2-feats { display: grid !important; grid-template-columns: 1fr; gap: 0; }
+	.p2-feat { display: flex !important; align-items: center; gap: 14px; padding: 10px 0 !important; }
+	.p2-feat .p2-ico { flex: none; }
+	.p2-feat h3 { font-size: 15px; margin: 0 0 2px; }
+	.p2-feat p { font-size: 13.5px; line-height: 1.45; margin: 0; }
+
+	/* 3 étapes : liste compacte */
+	.p2-steps-sec { padding-top: 36px; padding-bottom: 36px; }
+	.p2-steps { gap: 14px; margin-top: 18px; }
+	.p2-step { display: grid; grid-template-columns: 40px 1fr; column-gap: 12px; align-items: start; }
+	.p2-step > * { grid-column: 2; }
+	.p2-step .p2-num { grid-column: 1; grid-row: 1 / span 3; margin: 0; }
+	.p2-step > *, .p2-steps > * { margin-block-start: 0 !important; }
+	.p2-step .p2-tick { display: none; }
+	.p2-step .p2-num { font-size: 15px; font-weight: 600; color: var(--p2-emer-d); padding-top: 2px; }
+	.p2-step h3 { margin: 2px 0 2px; }
+	.p2-step p { margin: 0; font-size: 14px; }
+
+	/* Écoles en vedette : carrousel qui glisse */
+	.p2-ecoles { padding-top: 40px; padding-bottom: 44px; }
+	.p2-egrid {
+		display: flex !important; gap: 12px; overflow-x: auto; overflow-y: hidden;
+		scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; scrollbar-width: none;
+		margin: 0 -24px; padding: 2px 24px 6px; scroll-padding-left: 24px;
+	}
+	.p2-egrid::-webkit-scrollbar { display: none; }
+	.p2-egrid .p2-ecard { flex: 0 0 78%; scroll-snap-align: start; }
+	.p2-ecard .p2-photo { height: 120px; }
+
+	/* Sélection du mois : 3 formations */
+	.p2-ftable tbody tr:nth-child(n+4) { display: none !important; }
+	.p2-band .p2-legend { display: none; }
+
+	/* Établissements : texte court + bouton qui ouvre le formulaire */
+	.p2-etab { padding: 40px 0 44px; }
+	.p2-etab ul { display: none; }
+	.p2-etab .p2-eform { display: none; }
+	.p2-etab.p2m-open .p2-eform { display: block; }
+	.p2-etab.p2m-open .p2m-etab-btn { display: none; }
+	.p2m-etab-btn {
+		display: inline-flex; align-items: center; justify-content: center; min-height: 48px; margin-top: 8px;
+		padding: 0 22px; border: none; border-radius: 10px; background: #fff; color: var(--p2-forest);
+		font: 500 15px/1.2 inherit; font-family: inherit; cursor: pointer;
+	}
+	.p2-etab .p2-wrap { gap: 20px; }
+}
+
+/* ================= FICHE ÉCOLE (corrections 10/11/2026) ================= */
+@media (max-width: 1000px) {
+	/* Flèche des rubriques : taille fixe (elle s'affichait en géant) */
+	.p2-ec-sec-chev { width: 20px; height: 20px; }
+}
+@media (max-width: 719px) {
+	/* Texte des rubriques sur toute la largeur */
+	.p2-ec-sec-body { padding: 0 16px 16px; font-size: 14px; line-height: 1.6; }
+	.p2-ec-sec-head { gap: 12px; }
+
+	/* Liste des formations de l'école : titre sur une ligne, lien dessous */
+	.p2-ecfrow { align-items: flex-start; gap: 10px; }
+	.p2-ecfrow a { display: block; font-size: 14.5px; line-height: 1.4; }
+	.p2-ecfrow a b { font-weight: 600; }
+	.p2-ecf-cta { display: block; margin-top: 4px; font-size: 13px; }
+
+	/* Titre de l'école : plus de chevauchement avec le bouton */
+	.p2-schoolhero-title { overflow-wrap: anywhere; }
+
+	/* Barre du bas : le prix ne passe plus sous le bouton */
+	.p2m-cbar { padding-right: 190px; }
+	.p2m-cbar span, .p2m-cbar b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+	.p2m-cbar b { font-size: 15px; }
+	body.p2m-has-cbar .p2-cf-fab { max-width: 176px; padding: 0 16px 0 12px; font-size: 14px; gap: 8px; }
+	body.p2m-has-cbar .p2-cf-fab span { white-space: nowrap; }
+}
+
+/* ================= FICHE ÉCOLE : couverture plein écran (option E, 10/11/2026) ================= */
+@media (min-width: 720px) {
+	/* Photo d'illustration réservée au mobile : l'ordinateur garde son en-tête actuel */
+	.p2-schoolhero > img.p2-schoolhero-fb { display: none; }
+}
+@media (max-width: 719px) {
+	.p2-schoolhero {
+		display: block; position: relative; height: 300px; margin: 0 -24px; padding: 0;
+		border: none; border-radius: 0; overflow: hidden; background: #132019;
+	}
+	.p2-schoolhero > img {
+		position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+		border-radius: 0; z-index: 0;
+	}
+	.p2-schoolhero-shade {
+		display: block; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+		background: linear-gradient(to top, rgba(8,20,15,.94) 0%, rgba(8,20,15,.6) 42%, rgba(8,20,15,.12) 100%);
+	}
+	.p2-schoolhero .p2-plaquette-btn {
+		position: absolute; top: 12px; right: 16px; bottom: auto; left: auto; z-index: 3; margin: 0;
+		padding: 8px 14px; font-size: 12.5px; font-weight: 600;
+		background: rgba(255,255,255,.95); color: var(--p2-emer-d); box-shadow: none;
+	}
+	.p2-schoolhero-in {
+		position: absolute; left: 0; right: 0; bottom: 0; z-index: 2;
+		display: flex; flex-wrap: nowrap; align-items: flex-end; gap: 14px;
+		width: auto; margin: 0; padding: 0 20px 18px;
+		background: none; border-radius: 0; box-shadow: none;
+	}
+	.p2-schoolhero-logo { width: 60px; height: 60px; border-radius: 14px; box-shadow: 0 6px 18px rgba(0,0,0,.3); }
+	.p2-schoolhero-body { flex: 1; min-width: 0; }
+	.p2-schoolhero-badges { margin-bottom: 4px; color: #CFEBDD; }
+	.p2-schoolhero-title {
+		color: #fff; font-size: 19px; font-weight: 600; line-height: 1.3;
+		text-shadow: 0 2px 10px rgba(0,0,0,.35);
+	}
+	/* Boutons de partage : sous la photo (déplacés par mobile-v2.js) */
+	.p2-schoolhero-in .p2-schoolhero-share { display: none; }
+	.p2-schoolhero-share.p2m-share-out {
+		display: block; width: auto; margin: 14px 0 0; padding: 0; border: none;
+	}
+}
+
+/* ================= FICHE FORMATION : version épurée (validée le 10/11/2026) ================= */
+.p2m-hcard, .p2m-infos, .p2m-cbar-btn { display: none; }
+@media (max-width: 719px) {
+	body.single-formation .clarte-bc { display: none; }
+	body.single-formation .p2-ffmain { display: flex; flex-direction: column; gap: 12px; }
+	body.single-formation .p2-ffmain > * { margin-top: 0 !important; margin-bottom: 0 !important; }
+	body.single-formation .p2-ffmain > .clarte-ff-head,
+	body.single-formation .p2-ffmain > .clarte-ff-title,
+	body.single-formation .p2-ffmain > .p2-infobar { display: none; }
+	/* Partage : panneau qui s'ouvre si le téléphone n'a pas le partage natif */
+	body.single-formation.p2m-share-open .clarte-ff-title { display: block; position: fixed; top: 76px; left: 16px; right: 16px; z-index: 60; }
+	body.single-formation.p2m-share-open .clarte-ff-title .meta { display: none; }
+	body.single-formation.p2m-share-open .clarte-ff-title .p2-share {
+		display: flex; flex-wrap: wrap; padding: 12px 14px; background: #fff;
+		border: 1px solid var(--p2-hair-d); border-radius: 14px; box-shadow: 0 12px 30px rgba(22,33,26,.18);
+	}
+
+	/* Photo bord à bord */
+	body.single-formation .p2-ffmain > .clarte-cover {
+		order: 0; position: relative; height: 190px; margin: -8px -24px 0 !important; border-radius: 0; overflow: hidden;
+	}
+	body.single-formation .p2-ffmain > .clarte-cover > img { width: 100%; height: 100%; object-fit: cover; border-radius: 0; }
+	body.single-formation .clarte-cover .p2-plaquette-btn { display: none; }
+
+	/* Carte d'en-tête */
+	body.single-formation .p2-ffmain > .p2m-hcard { margin: -60px -8px 0 !important; }
+	.p2m-hcard {
+		order: 1; display: flex; flex-direction: column; gap: 12px; position: relative; z-index: 2;
+		margin: -60px -8px 0 !important; padding: 18px 18px 20px; background: #fff; border-radius: 14px;
+		box-shadow: 0 2px 10px rgba(22,33,26,.06);
+	}
+	.p2m-crumb { font-size: 12px; color: var(--p2-gray); }
+	.p2m-chips { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+	.p2m-chip {
+		display: inline-flex; align-items: center; height: 28px; padding: 0 12px; border: 1px solid var(--p2-ink);
+		border-radius: 99px; font-size: 12px; font-weight: 500; color: var(--p2-ink); white-space: nowrap;
+	}
+	.p2m-chip.is-acc { border-color: #C8E4D6; color: var(--p2-emer-d); }
+	.p2m-icons { display: flex; gap: 0; position: absolute; top: 8px; right: 8px; }
+	.p2m-crumb { padding-right: 84px; }
+	.p2m-ic-btn {
+		display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; padding: 0;
+		border: none; background: none; color: var(--p2-emer); cursor: pointer;
+	}
+	.p2m-ic-btn svg { width: 22px; height: 22px; }
+	.p2m-sh { color: var(--p2-ink); }
+	.p2m-fav.is-on svg { fill: var(--p2-emer); }
+	.p2m-school { font-size: 13px; color: var(--p2-gray); text-decoration: none; margin-bottom: -10px; }
+	.p2m-hcard h1 { margin: 0; font-size: 22px; font-weight: 700; line-height: 1.25; color: var(--p2-ink); }
+	.p2m-btn {
+		display: flex; align-items: center; justify-content: center; width: 100%; height: 48px; padding: 0;
+		border-radius: 10px; font: inherit; font-size: 15px; font-weight: 600; cursor: pointer;
+	}
+	.p2m-btn-main { margin-top: 6px; border: none; background: var(--p2-emer); color: #fff; }
+	.p2m-btn-sec { height: 46px; border: 1.5px solid var(--p2-ink); background: #fff; color: var(--p2-ink); font-size: 14px; font-weight: 500; }
+
+	/* Infos essentielles : 3 colonnes × 2 lignes, sans pictos */
+	.p2m-infos { order: 2; display: block; margin: 0 -8px !important; padding: 16px 16px 6px; background: #fff; border-radius: 14px; }
+	.p2m-infos-t { font-size: 15px; font-weight: 700; color: var(--p2-ink); margin-bottom: 4px; }
+	.p2m-infos-g { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+	.p2m-info { display: flex; flex-direction: column; gap: 3px; min-width: 0; padding: 12px 8px 12px 12px; border-left: 1px solid #EFECE3; }
+	.p2m-info:nth-child(3n+1) { padding-left: 0; border-left: none; }
+	.p2m-info:nth-child(n+4) { border-top: 1px solid #EFECE3; }
+	.p2m-info span { font-size: 10px; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; color: var(--p2-gray); }
+	.p2m-info b { font-size: 12.5px; font-weight: 600; line-height: 1.3; color: var(--p2-ink); overflow-wrap: anywhere; }
+	.p2m-info.is-key b { color: var(--p2-emer-d); }
+
+	/* Rubriques */
+	body.single-formation .p2-ffmain > .p2-ff-nav-layout { order: 3; display: block; margin: 8px -24px 0 !important; }
+	body.single-formation .p2-ff-nav { display: none !important; }
+	body.single-formation .p2-ff-section { margin: 0 !important; padding: 0 !important; background: none; border: none; box-shadow: none; border-radius: 0; }
+	/* Présentation : carte ouverte */
+	body.single-formation .p2-ff-section.p2m-pres { width: auto; max-width: none; flex: none; margin: 0 16px 20px !important; padding: 18px !important; background: #fff; border-radius: 14px; }
+	body.single-formation .p2m-pres > h2 { font-size: 16px; font-weight: 700; margin: 0 0 10px; color: var(--p2-ink); }
+	body.single-formation .p2m-pres p { font-size: 14px; line-height: 1.65; color: #4A554F; margin: 0; }
+	/* Les 5 autres : lignes pleine largeur */
+	body.single-formation .p2-ff-section.p2m-acc { background: #fff; border-bottom: 1px solid #E7E1D4; }
+	body.single-formation .p2-ff-section.p2m-acc:nth-child(2) { border-top: 1px solid #E7E1D4; }
+	body.single-formation .p2m-acc-h { margin: 0 !important; padding: 0; font-size: inherit; }
+	.p2m-acc-head {
+		display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%; padding: 20px;
+		margin: 0; border: none; background: none; text-align: left; font: inherit; color: var(--p2-ink); cursor: pointer;
+	}
+	.p2m-acc-head .lb { font-size: 15px; font-weight: 600; }
+	.p2m-acc-head .chev { flex: none; width: 20px; height: 20px; color: #94A3B8; transition: transform .2s; }
+	.p2m-acc.is-open .p2m-acc-head .chev { transform: rotate(180deg); color: var(--p2-emer-d); }
+	.p2m-acc .p2m-acc-body { display: none; padding: 0 20px 20px; font-size: 14px; line-height: 1.65; color: #4A554F; }
+	.p2m-acc.is-open .p2m-acc-body { display: block; }
+	.p2m-acc-body p { font-size: 14px; line-height: 1.65; margin: 0 0 10px; }
+	.p2m-acc-body p:last-child { margin-bottom: 0; }
+	body.single-formation .p2m-acc-body .clarte-checkrow { padding: 4px 0; font-size: 14px; border: none; }
+	.p2m-acc-body .p2-metiers-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+
+	/* L'établissement : une ligne */
+	body.single-formation .p2m-estab-small .p2-estab-cols { display: none; }
+	.p2m-estab-mini { display: flex; align-items: center; gap: 12px; text-decoration: none; color: inherit; }
+	.p2m-estab-mini .lg {
+		width: 48px; height: 48px; flex: none; border-radius: 12px; border: 1px solid #E7E1D4;
+		color: var(--p2-emer-d); font-weight: 700; font-size: 13px; display: flex; align-items: center; justify-content: center;
+	}
+	.p2m-estab-mini .tx { flex: 1; min-width: 0; }
+	.p2m-estab-mini .tx b { display: block; font-size: 14.5px; font-weight: 600; line-height: 1.3; color: var(--p2-ink); }
+	.p2m-estab-mini .tx span { font-size: 12.5px; color: var(--p2-gray); }
+	.p2m-estab-mini .go { font-size: 13.5px; font-weight: 600; color: var(--p2-emer-d); white-space: nowrap; }
+
+	/* Barre du bas : prix à gauche, bouton à droite ; apparaît quand le bouton du haut sort de l'écran */
+	body.p2m-cbar-formation .p2-cf-fab { display: none !important; }
+	body.p2m-cbar-formation .p2m-cbar {
+		flex-direction: row; align-items: center; justify-content: space-between; gap: 12px;
+		height: calc(72px + env(safe-area-inset-bottom, 0px)); padding: 0 14px env(safe-area-inset-bottom, 0px) 18px;
+		transform: translateY(110%); box-shadow: 0 -6px 20px rgba(22,33,26,.06);
+	}
+	body.p2m-cbar-formation.p2m-cbar-on .p2m-cbar { transform: none; }
+	html.p2-cf-typing body.p2m-cbar-formation .p2m-cbar,
+	html.p2-cf-lock body.p2m-cbar-formation .p2m-cbar { transform: translateY(110%); }
+	body.p2m-cbar-formation .p2m-cbar .pr { display: flex; flex-direction: column; min-width: 0; }
+	body.p2m-cbar-formation .p2m-cbar b { font-size: 15px; font-weight: 700; color: var(--p2-ink); white-space: nowrap; }
+	body.p2m-cbar-formation .p2m-cbar small { font-size: 11.5px; color: var(--p2-gray); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+	.p2m-cbar-btn {
+		display: flex; flex: none; align-items: center; justify-content: center; height: 48px; padding: 0 22px;
+		border: none; border-radius: 10px; background: var(--p2-emer); color: #fff;
+		font: inherit; font-size: 14.5px; font-weight: 600; cursor: pointer;
+	}
+	body.p2m-cbar-formation.p2-cf-on { padding-bottom: 76px; }
+}
+
+/* ================= Fiches formation et école : ajustements (10/11/2026, soir) ================= */
+@media (max-width: 719px) {
+	/* Encart d'infos : la dernière case occupe la place restante de sa ligne */
+	.p2m-info:last-child:nth-child(3n+2) { grid-column: span 2; }
+	.p2m-info:last-child:nth-child(3n+1) { grid-column: 1 / -1; }
+	.p2m-infos { padding-top: 6px; }
+
+	/* Fiche formation : haut de carte un peu plus petit */
+	.p2m-crumb { font-size: 11.5px; }
+	.p2m-chip { height: 26px; padding: 0 10px; font-size: 11px; }
+	.p2m-school { font-size: 12px; margin-bottom: -8px; }
+	.p2m-hcard h1 { font-size: 19px; }
+	.p2m-btn-main { font-size: 14px; height: 46px; }
+	.p2m-btn-sec { font-size: 13.5px; height: 44px; }
+
+	/* Fiche école : encart d'infos comme la fiche formation, sans prix */
+	body.single-ecole .p2-infobar.p2m-hide { display: none; }
+	body.single-ecole .p2m-infos-ecole { display: block; margin: 16px 0 0 !important; border: 1px solid var(--p2-hair-d); }
+	/* Fiche école : rubriques sans icônes */
+	body.single-ecole .p2-ec-sec-ic { display: none !important; }
+	body.single-ecole .p2-ec-sec-head { padding: 16px; }
+	/* Fiche école : titre sur la photo un peu plus petit */
+	body.single-ecole .p2-schoolhero-title { font-size: 17px; }
+	body.single-ecole .p2-schoolhero-logo { width: 52px; height: 52px; }
+}
+
+/* Fiche formation mobile : photo collée sous l'en-tête, sans bandeau ni bordure (10/11/2026) */
+@media (max-width: 719px) {
+	body.single-formation .clarte-ff { padding-top: 0 !important; }
+	body.single-formation .p2-ffgrid { margin-top: 0 !important; }
+	body.single-formation .p2-ffmain > .clarte-cover { margin-top: 0 !important; border: none !important; }
+}
+
+/* Fiche école mobile : photo collée sous l'en-tête, sans bandeau (10/11/2026) */
+@media (max-width: 719px) {
+	body.single-ecole .clarte-bc { display: none; }
+	body.single-ecole .clarte-ff { padding-top: 0 !important; }
+	body.single-ecole .p2-schoolhero { margin-top: 0 !important; border: none !important; }
+}
+
+/* ================= Fiche école : carte style Studyportals (validée le 10/11/2026) ================= */
+.p2m-ecard { display: none; }
+@media (max-width: 719px) {
+	body.single-ecole .p2-schoolhero .p2-plaquette-btn { display: none; }
+	body.single-ecole .p2m-infos-ecole { display: none !important; }
+	.p2m-ecard {
+		display: flex; flex-direction: column; gap: 16px; position: relative; z-index: 3;
+		margin: 14px -8px 0; padding: 18px; background: #fff; border-radius: 14px;
+		box-shadow: 0 2px 10px rgba(22,33,26,.06);
+	}
+	.p2m-ecard .p2m-btn-main { margin-top: 0; height: 48px; font-size: 15px; }
+	.p2m-estats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 14px 0; border-radius: 12px; background: #F3F1EA; }
+	.p2m-estat { display: flex; flex-direction: column; align-items: center; gap: 2px; text-align: center; border-left: 1px solid #D6CEBC; }
+	.p2m-estat:first-child { border-left: none; }
+	.p2m-estat b { font-size: 16px; font-weight: 700; color: var(--p2-ink); }
+	.p2m-estat span { font-size: 12px; font-weight: 500; color: var(--p2-emer-d); }
+	.p2m-erows { display: flex; flex-direction: column; }
+	.p2m-erow { display: flex; align-items: center; justify-content: space-between; padding: 7px 0; }
+	.p2m-erow span { font-size: 13px; color: var(--p2-gray); }
+	.p2m-erow b { font-size: 13px; font-weight: 600; color: var(--p2-ink); }
+	.p2m-efoot { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding-top: 12px; border-top: 1px solid #EFECE3; }
+	.p2m-elink { padding: 8px 0; border: none; background: none; color: var(--p2-emer-d); font: inherit; font-size: 13.5px; font-weight: 600; cursor: pointer; text-align: left; }
+	.p2-schoolhero-share.p2m-share-card { display: block; flex: none; width: auto; margin: 0; padding: 0; border: none; }
+	.p2m-share-card .p2-share { gap: 6px; flex-wrap: nowrap; }
+	.p2m-share-card .p2-share-l, .p2m-share-card .p2-share > a:nth-of-type(3), .p2m-share-card .p2-share > a:nth-of-type(4) { display: none; }
+	.p2m-share-card .p2-share-a { width: 34px; height: 34px; background: var(--p2-emer-pale); border-color: transparent; color: var(--p2-emer-d); }
+	/* La section des rubriques démarre sous la carte */
+	body.single-ecole .p2-ec-nav-layout { margin-top: 18px; }
+}

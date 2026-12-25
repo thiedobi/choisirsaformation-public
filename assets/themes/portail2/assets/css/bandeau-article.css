@@ -1,0 +1,21 @@
+/* Bannière des articles — version plate (20/12/2026) */
+body .p2-bn{position:relative;overflow:hidden;display:grid;grid-template-columns:1fr auto;grid-template-rows:auto 1fr;grid-template-areas:"lg ic" "tt tt";min-height:360px;padding:26px 32px 76px;border-radius:14px;background:#234D38;color:#fff;margin:22px 0 26px;box-sizing:border-box}
+body .p2-bn .p2-bn__sy{position:absolute;width:400px;height:auto;right:-90px;bottom:-120px;opacity:.55;pointer-events:none;max-width:none}
+body .p2-bn .p2-bn__lg{grid-area:lg;height:32px;width:auto;position:relative;z-index:1;justify-self:start;max-width:none}
+body .p2-bn .p2-bn__ic{grid-area:ic;position:relative;z-index:1;width:92px;height:92px;border-radius:50%!important;background:rgba(255,255,255,.10);border:1.5px solid rgba(255,255,255,.30);display:grid;place-items:center;align-self:start;box-sizing:border-box}
+body .p2-bn .p2-bn__ic svg{width:44px;height:44px;fill:none;stroke:#fff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+body .p2-bn h1{grid-area:tt;align-self:end;position:relative;z-index:1;margin:0!important;padding:0!important;color:#fff!important;font-size:clamp(26px,3.6vw,36px)!important;font-weight:600!important;line-height:1.2!important;letter-spacing:-.01em;max-width:560px;text-align:left}
+body .p2-bn.t-clair{background:#E0F0E8;color:#141414}
+body .p2-bn.t-clair h1{color:#141414!important}
+body .p2-bn.t-clair .p2-bn__sy{opacity:.2}
+body .p2-bn.t-clair .p2-bn__ic{background:#347454;border-color:#347454}
+body .p2-bn.t-clair .p2-bn__ic svg{stroke:#fff}
+body .p2-bn.t-vert{background:#347454}
+body .p2-bn.t-vert .p2-bn__sy{opacity:.35;filter:brightness(.7)}
+/* Fiches métiers : même bannière, fond blanc avec léger dégradé vers le vert clair (24/12/2026) */
+body .p2-bn.t-metier{background:linear-gradient(120deg,#fff 40%,#DCEFE5 100%);color:#000;border:1px solid #E3E8E4}
+body .p2-bn.t-metier h1{color:#000!important}
+body .p2-bn.t-metier .p2-bn__sy{opacity:.13}
+body .p2-bn.t-metier .p2-bn__ic{background:rgba(255,255,255,.6);border-color:rgba(52,116,84,.35)}
+body .p2-bn.t-metier .p2-bn__ic svg{stroke:#347454}
+@media(max-width:700px){body .p2-bn{min-height:240px;padding:18px 18px 44px;border-radius:12px}body .p2-bn .p2-bn__ic{width:56px;height:56px}body .p2-bn .p2-bn__ic svg{width:28px;height:28px}body .p2-bn h1{font-size:24px!important}body .p2-bn .p2-bn__sy{width:260px;right:-60px;bottom:-80px}}

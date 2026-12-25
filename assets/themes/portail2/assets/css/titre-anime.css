@@ -1,0 +1,7 @@
+/* Accueil : dernier mot du titre qui défile (11/12/2026) */
+.p2-hero h1 .p2-rot{display:inline-block;white-space:nowrap}
+.p2-hero h1 .p2-rot.is-anime{position:relative;overflow:hidden;vertical-align:bottom;height:1.2em;line-height:1.2;transition:width .55s cubic-bezier(.65,0,.35,1)}
+.p2-hero h1 .p2-rot.is-anime .p2-rot-w{position:absolute;left:0;top:0;white-space:nowrap;line-height:1.2;transition:transform .65s cubic-bezier(.65,0,.35,1),opacity .65s ease}
+.p2-hero h1 .p2-rot-w.is-on{transform:translateY(0);opacity:1}
+.p2-hero h1 .p2-rot-w.is-in{transform:translateY(100%);opacity:0}
+.p2-hero h1 .p2-rot-w.is-out{transform:translateY(-100%);opacity:0}

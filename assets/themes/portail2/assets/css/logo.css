@@ -1,0 +1,62 @@
+/* Logo ChoisirSaFormation — en-tête (horizontal) et pied de page (vertical).
+   Mis à jour le 11/12/2026 avec le logo final. Ancienne version :
+   assets/img/ancien-logo-20261211/ */
+
+.p2-brand{display:inline-flex;align-items:center;line-height:0}
+.p2-logo{display:block;width:auto;height:22px}
+
+/* Pied de page : logo vertical blanc */
+.p2-brand-foot{margin:0 0 16px}
+.p2-brand-foot .p2-logo{height:64px}
+
+/* Écrans intermédiaires : évite que le logo écrase le menu */
+@media (min-width:720px) and (max-width:1023px){
+  .p2-logo{height:19px}
+}
+
+/* Téléphone : logo réduit pour laisser la place à la loupe et au menu */
+@media (max-width:719px){
+  .p2-logo{height:18px}
+  .p2-brand-foot .p2-logo{height:56px}
+}
+@media (max-width:359px){
+  .p2-logo{height:15px}
+}
+
+/* Encarts foncés en vert du logo #347454 (choix B, 11/12/2026).
+   Le pied de page garde son fond vert très foncé. */
+body .p2-etab,
+body .clarte-art-cta,
+body .clarte-ab-cta,
+body .p2-cmpbar,
+body .p2-drawer-pro{background:#347454}
+body .p2-cmpbar{box-shadow:0 14px 34px rgba(24,53,38,.35)}
+body .p2-etab::before,
+body .p2-etab::after{border-color:rgba(255,255,255,.16)}
+body .p2-etab .p2-lead{color:rgba(255,255,255,.82)}
+body .p2-eform label{color:rgba(255,255,255,.85)}
+body .p2-eform input,
+body .p2-eform textarea{border-color:rgba(255,255,255,.30)}
+body .p2-eform input:focus,
+body .p2-eform textarea:focus{border-color:#fff}
+body .p2-eform input::placeholder,
+body .p2-eform textarea::placeholder,
+body .p2-etab .p2-note{color:rgba(255,255,255,.62)}
+
+/* Encarts foncés : dégradé vert foncé + symbole du logo en filigrane (11/12/2026) */
+body .p2-etab,
+body .clarte-art-cta,
+body .clarte-ab-cta,
+body .p2-cmpbar,
+body .p2-drawer-pro{background:linear-gradient(135deg,#2B5F45 0%,#1E4231 55%,#183526 100%)}
+body .p2-etab{position:relative;overflow:hidden}
+body .p2-etab::before{content:"";position:absolute;left:-110px;bottom:-150px;width:520px;height:520px;border:0;border-radius:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 132.29 132.29'%3E%3Cpath fill='white' d='M112.91,19.37C100.94,7.4,84.4,0,66.14,0S31.34,7.4,19.37,19.37C7.4,31.34,0,47.88,0,66.14,0,102.67,29.61,132.29,66.14,132.29c18.26,0,34.8-7.41,46.77-19.38,11.97-11.97,19.38-28.51,19.38-46.77s-7.41-34.8-19.38-46.77ZM93.5,88.23c-6.32,4.92-15.51,7.37-27.57,7.37s-20.83-2.53-27.14-7.57c-6.31-5.06-9.47-12.21-9.47-21.47,0-9.81,3.09-17.25,9.26-22.3,6.17-5.05,15.29-7.57,27.35-7.57s20.9,2.52,27.36,7.57c6.45,5.05,9.67,12.49,9.67,22.3s-3.15,16.77-9.46,21.67Z'/%3E%3C/svg%3E") center/contain no-repeat;opacity:.045;pointer-events:none}
+body .p2-etab::after{content:none;display:none}
+@media (max-width:719px){
+  body .p2-etab::before{width:320px;height:320px;left:-90px;bottom:-110px}
+}
+
+/* Formulaire établissements : champs et bouton de même largeur (11/12/2026) */
+body .p2-eform input,
+body .p2-eform textarea,
+body .p2-eform .p2-btn{box-sizing:border-box;width:100%;max-width:100%}

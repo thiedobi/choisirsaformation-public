@@ -1,0 +1,148 @@
+/* Contraste et gras (13/12/2026, validé par Cheikh sur l'aperçu À propos) : titres en noir, éléments en gras d'un niveau au-dessus. Pied de page et en-tête non concernés. */
+body .wp-site-blocks > :not(header):not(footer) p.p2-eyebrow.wp-block-paragraph.p2-anim, body .wp-site-blocks > p.p2-eyebrow.wp-block-paragraph.p2-anim{font-weight:700!important}
+body .wp-site-blocks > :not(header):not(footer) h1.p2-anim, body .wp-site-blocks > h1.p2-anim{font-weight:700!important}
+body .wp-site-blocks > :not(header):not(footer) span.p2-u, body .wp-site-blocks > span.p2-u{font-weight:700!important}
+body .wp-site-blocks > :not(header):not(footer) span.p2-rot-w, body .wp-site-blocks > span.p2-rot-w{font-weight:700!important}
+body .wp-site-blocks > :not(header):not(footer) button.p2-btn.p2-btn-emer, body .wp-site-blocks > button.p2-btn.p2-btn-emer{font-weight:700!important}
+body .wp-site-blocks > :not(header):not(footer) a.p2-quizlink.p2-anim, body .wp-site-blocks > a.p2-quizlink.p2-anim{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) a.p2-quizlink.p2-anim > b, body .wp-site-blocks > a.p2-quizlink.p2-anim > b{font-weight:700!important}
+body .wp-site-blocks > :not(header):not(footer) div.wp-block-group.wp-block-group-is-layout-flow > h3, body .wp-site-blocks > div.wp-block-group.wp-block-group-is-layout-flow > h3{font-weight:600!important;color:#000!important}
+body .wp-site-blocks > :not(header):not(footer) p.p2-eyebrow.wp-block-paragraph, body .wp-site-blocks > p.p2-eyebrow.wp-block-paragraph{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) h2.p2-sec-title, body .wp-site-blocks > h2.p2-sec-title{font-weight:500!important;color:#000!important}
+body .wp-site-blocks > :not(header):not(footer) div.wp-block-group.p2-step > h3, body .wp-site-blocks > div.wp-block-group.p2-step > h3{font-weight:600!important;color:#000!important}
+body .wp-site-blocks > :not(header):not(footer) a.p2-sec-link, body .wp-site-blocks > a.p2-sec-link{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) a.p2-dcell.p2-anim > h3, body .wp-site-blocks > a.p2-dcell.p2-anim > h3{font-weight:600!important;color:#000!important}
+body .wp-site-blocks > :not(header):not(footer) p.p2-eyebrow, body .wp-site-blocks > p.p2-eyebrow{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) div.p2-info > h3, body .wp-site-blocks > div.p2-info > h3{font-weight:600!important;color:#000!important}
+body .wp-site-blocks > :not(header):not(footer) tr > th, body .wp-site-blocks > tr > th{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) td.p2-fname, body .wp-site-blocks > td.p2-fname{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) td.p2-price, body .wp-site-blocks > td.p2-price{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) p.p2-eyebrow.p2-eyebrow-amber.wp-block-paragraph, body .wp-site-blocks > p.p2-eyebrow.p2-eyebrow-amber.wp-block-paragraph{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) h2.p2-anim, body .wp-site-blocks > h2.p2-anim{font-weight:500!important}
+body .wp-site-blocks > :not(header):not(footer) p.p2-eform-title, body .wp-site-blocks > p.p2-eform-title{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) form.p2-eform.clarte-jsform > label, body .wp-site-blocks > form.p2-eform.clarte-jsform > label{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) span.p2-req, body .wp-site-blocks > span.p2-req{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) button.p2-btn.p2-btn-white, body .wp-site-blocks > button.p2-btn.p2-btn-white{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) a.p2-btn.p2-btn-emer.p2-anim, body .wp-site-blocks > a.p2-btn.p2-btn-emer.p2-anim{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) form.clarte-searchbar.p2-frm-search > button, body .wp-site-blocks > form.clarte-searchbar.p2-frm-search > button{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) div.clarte-filters__head > strong, body .wp-site-blocks > div.clarte-filters__head > strong{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) button.clarte-clear, body .wp-site-blocks > button.clarte-clear{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) span.clarte-acc__title, body .wp-site-blocks > span.clarte-acc__title{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) span.clarte-acc__badge, body .wp-site-blocks > span.clarte-acc__badge{font-weight:800!important}
+body .wp-site-blocks > :not(header):not(footer) button.p2-filterbtn, body .wp-site-blocks > button.p2-filterbtn{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) span.p2-filterbtn-badge, body .wp-site-blocks > span.p2-filterbtn-badge{font-weight:700!important}
+body .wp-site-blocks > :not(header):not(footer) div.count.p2-count > b, body .wp-site-blocks > div.count.p2-count > b{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) button.p2-favtoggle > b, body .wp-site-blocks > button.p2-favtoggle > b{font-weight:700!important}
+body .wp-site-blocks > :not(header):not(footer) p.p2-cmp-hint > b, body .wp-site-blocks > p.p2-cmp-hint > b{font-weight:700!important}
+body .wp-site-blocks > :not(header):not(footer) span.clarte-monogram, body .wp-site-blocks > span.clarte-monogram{font-weight:700!important}
+body .wp-site-blocks > :not(header):not(footer) span.p2-rc-cert, body .wp-site-blocks > span.p2-rc-cert{font-weight:700!important}
+body .wp-site-blocks > :not(header):not(footer) span.p2-cmpbox-txt, body .wp-site-blocks > span.p2-cmpbox-txt{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) div.p2-rc-school, body .wp-site-blocks > div.p2-rc-school{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) div.p2-rc-icons > span, body .wp-site-blocks > div.p2-rc-icons > span{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) span.p2-rc-price, body .wp-site-blocks > span.p2-rc-price{font-weight:700!important}
+body .wp-site-blocks > :not(header):not(footer) span.p2-fav-txt, body .wp-site-blocks > span.p2-fav-txt{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) button.p2-loadmore, body .wp-site-blocks > button.p2-loadmore{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) section.wp-block-group.clarte-ec-hero > h1, body .wp-site-blocks > section.wp-block-group.clarte-ec-hero > h1{font-weight:400!important;color:#000!important}
+body .wp-site-blocks > :not(header):not(footer) a.wp-block-button__link.wp-element-button, body .wp-site-blocks > a.wp-block-button__link.wp-element-button{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) div.clarte-ec-count > b, body .wp-site-blocks > div.clarte-ec-count > b{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) span.clarte-ec-type, body .wp-site-blocks > span.clarte-ec-type{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) a.clarte-ec-card > h3, body .wp-site-blocks > a.clarte-ec-card > h3{font-weight:600!important;color:#000!important}
+body .wp-site-blocks > :not(header):not(footer) div.clarte-ec-meta > span, body .wp-site-blocks > div.clarte-ec-meta > span{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) span.clarte-badge, body .wp-site-blocks > span.clarte-badge{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) span.clarte-ec-btn, body .wp-site-blocks > span.clarte-ec-btn{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) span.clarte-badge.clarte-badge--green, body .wp-site-blocks > span.clarte-badge.clarte-badge--green{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) div > h2, body .wp-site-blocks > div > h2{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) a.clarte-btn-acc, body .wp-site-blocks > a.clarte-btn-acc{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) a.clarte-btn-out, body .wp-site-blocks > a.clarte-btn-out{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) section.wp-block-group.clarte-ab-wrap > h1, body .wp-site-blocks > section.wp-block-group.clarte-ab-wrap > h1{font-weight:400!important;color:#000!important}
+body .wp-site-blocks > :not(header):not(footer) div.col > h2, body .wp-site-blocks > div.col > h2{font-weight:700!important;color:#000!important}
+body .wp-site-blocks > :not(header):not(footer) p.fort, body .wp-site-blocks > p.fort{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) h2.clarte-ab-h2, body .wp-site-blocks > h2.clarte-ab-h2{font-weight:500!important;color:#000!important}
+body .wp-site-blocks > :not(header):not(footer) div.wp-block-group.clarte-ab-val > h3, body .wp-site-blocks > div.wp-block-group.clarte-ab-val > h3{font-weight:600!important;color:#000!important}
+body .wp-site-blocks > :not(header):not(footer) p.tag.wp-block-paragraph, body .wp-site-blocks > p.tag.wp-block-paragraph{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) div.wp-block-group.clarte-ab-audcard > h3, body .wp-site-blocks > div.wp-block-group.clarte-ab-audcard > h3{font-weight:600!important;color:#000!important}
+body .wp-site-blocks > :not(header):not(footer) p.lnk.wp-block-paragraph > a, body .wp-site-blocks > p.lnk.wp-block-paragraph > a{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) div.wp-block-group.txt > h2, body .wp-site-blocks > div.wp-block-group.txt > h2{font-weight:500!important;color:#000!important}
+body .wp-site-blocks > :not(header):not(footer) div.wp-block-group.clarte-ab-cta > h2, body .wp-site-blocks > div.wp-block-group.clarte-ab-cta > h2{font-weight:500!important}
+body .wp-site-blocks > :not(header):not(footer) section.wp-block-group.clarte-ct-hero > h1, body .wp-site-blocks > section.wp-block-group.clarte-ct-hero > h1{font-weight:400!important;color:#000!important}
+body .wp-site-blocks > :not(header):not(footer) button.clarte-ct-tab.on, body .wp-site-blocks > button.clarte-ct-tab.on{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) button.clarte-ct-tab, body .wp-site-blocks > button.clarte-ct-tab{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) form.clarte-ct-panel.on > h2, body .wp-site-blocks > form.clarte-ct-panel.on > h2{font-weight:600!important;color:#000!important}
+body .wp-site-blocks > :not(header):not(footer) div.clarte-field > label, body .wp-site-blocks > div.clarte-field > label{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) span.req, body .wp-site-blocks > span.req{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) div.clarte-field.clarte-other > label, body .wp-site-blocks > div.clarte-field.clarte-other > label{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) button.clarte-ct-submit, body .wp-site-blocks > button.clarte-ct-submit{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) form.clarte-ct-panel.clarte-jsform > h2, body .wp-site-blocks > form.clarte-ct-panel.clarte-jsform > h2{font-weight:600!important;color:#000!important}
+body .wp-site-blocks > :not(header):not(footer) div.wp-block-group.clarte-ct-faq > h2, body .wp-site-blocks > div.wp-block-group.clarte-ct-faq > h2{font-weight:600!important;color:#000!important}
+body .wp-site-blocks > :not(header):not(footer) div.wp-block-group.clarte-ct-q > h4, body .wp-site-blocks > div.wp-block-group.clarte-ct-q > h4{font-weight:600!important;color:#000!important}
+body .wp-site-blocks > :not(header):not(footer) aside.clarte-ct-card.clarte-ct-info > h3, body .wp-site-blocks > aside.clarte-ct-card.clarte-ct-info > h3{font-weight:600!important;color:#000!important}
+body .wp-site-blocks > :not(header):not(footer) div.l, body .wp-site-blocks > div.l{font-weight:700!important}
+body .wp-site-blocks > :not(header):not(footer) div.v, body .wp-site-blocks > div.v{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) div.clarte-ct-soc > a, body .wp-site-blocks > div.clarte-ct-soc > a{font-weight:700!important}
+body .wp-site-blocks > :not(header):not(footer) div.t > b, body .wp-site-blocks > div.t > b{font-weight:800!important}
+body .wp-site-blocks > :not(header):not(footer) section.wp-block-group.p2-quiz-hero > h1, body .wp-site-blocks > section.wp-block-group.p2-quiz-hero > h1{font-weight:600!important;color:#000!important}
+body .wp-site-blocks > :not(header):not(footer) h2.p2-qz-q, body .wp-site-blocks > h2.p2-qz-q{font-weight:400!important;color:#000!important}
+body .wp-site-blocks > :not(header):not(footer) span.k, body .wp-site-blocks > span.k{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) div.p2d > h1, body .wp-site-blocks > div.p2d > h1{font-weight:400!important;color:#000!important}
+body .wp-site-blocks > :not(header):not(footer) h2.az-l, body .wp-site-blocks > h2.az-l{font-weight:400!important;color:#000!important}
+body .wp-site-blocks > :not(header):not(footer) summary > a, body .wp-site-blocks > summary > a{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) section.p2d-sec > h2, body .wp-site-blocks > section.p2d-sec > h2{font-weight:500!important;color:#000!important}
+body .wp-site-blocks > :not(header):not(footer) span.clarte-fcard__cat, body .wp-site-blocks > span.clarte-fcard__cat{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) span.clarte-fcard__price, body .wp-site-blocks > span.clarte-fcard__price{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) span.clarte-fcard__more, body .wp-site-blocks > span.clarte-fcard__more{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) section.p2d-sec.p2d-faq > h2, body .wp-site-blocks > section.p2d-sec.p2d-faq > h2{font-weight:500!important;color:#000!important}
+body .wp-site-blocks > :not(header):not(footer) div.clarte-bc > b, body .wp-site-blocks > div.clarte-bc > b{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) h1.p2-schoolhero-title, body .wp-site-blocks > h1.p2-schoolhero-title{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) span.p2-share-ok, body .wp-site-blocks > span.p2-share-ok{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) div.p2-infocell > span, body .wp-site-blocks > div.p2-infocell > span{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) div.p2-infocell > b, body .wp-site-blocks > div.p2-infocell > b{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) a.p2-ec-navlink.on, body .wp-site-blocks > a.p2-ec-navlink.on{font-weight:700!important}
+body .wp-site-blocks > :not(header):not(footer) a.p2-ec-navlink, body .wp-site-blocks > a.p2-ec-navlink{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) span.p2-ec-sec-label, body .wp-site-blocks > span.p2-ec-sec-label{font-weight:800!important}
+body .wp-site-blocks > :not(header):not(footer) div.clarte-checkrow.p2-ecfrow > a, body .wp-site-blocks > div.clarte-checkrow.p2-ecfrow > a{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) a > b, body .wp-site-blocks > a > b{font-weight:800!important}
+body .wp-site-blocks > :not(header):not(footer) span.p2-ecf-cta, body .wp-site-blocks > span.p2-ecf-cta{font-weight:700!important}
+body .wp-site-blocks > :not(header):not(footer) a.clarte-seeall, body .wp-site-blocks > a.clarte-seeall{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) a.p2-loc-btn > span, body .wp-site-blocks > a.p2-loc-btn > span{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) button.p2-avis-open, body .wp-site-blocks > button.p2-avis-open{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) form.p2-avisform.clarte-jsform > h3, body .wp-site-blocks > form.p2-avisform.clarte-jsform > h3{font-weight:600!important;color:#000!important}
+body .wp-site-blocks > :not(header):not(footer) div > label, body .wp-site-blocks > div > label{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) div.p2-avis-subgrid__h, body .wp-site-blocks > div.p2-avis-subgrid__h{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) form.p2-avisform.clarte-jsform > label, body .wp-site-blocks > form.p2-avisform.clarte-jsform > label{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) form.p2-avisform.clarte-jsform > button, body .wp-site-blocks > form.p2-avisform.clarte-jsform > button{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) form.clarte-ff-form.clarte-jsform > h3, body .wp-site-blocks > form.clarte-ff-form.clarte-jsform > h3{font-weight:600!important;color:#000!important}
+body .wp-site-blocks > :not(header):not(footer) form.clarte-ff-form.clarte-jsform > label, body .wp-site-blocks > form.clarte-ff-form.clarte-jsform > label{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) div.clarte-other > label, body .wp-site-blocks > div.clarte-other > label{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) form.clarte-ff-form.clarte-jsform > button, body .wp-site-blocks > form.clarte-ff-form.clarte-jsform > button{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) div.school > a, body .wp-site-blocks > div.school > a{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) div.p2-titlerow > h1, body .wp-site-blocks > div.p2-titlerow > h1{font-weight:500!important;color:#000!important}
+body .wp-site-blocks > :not(header):not(footer) a.p2-ff-navlink.on, body .wp-site-blocks > a.p2-ff-navlink.on{font-weight:700!important}
+body .wp-site-blocks > :not(header):not(footer) a.p2-ff-navlink, body .wp-site-blocks > a.p2-ff-navlink{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) div.p2-ff-section > h2, body .wp-site-blocks > div.p2-ff-section > h2{font-weight:800!important;color:#000!important}
+body .wp-site-blocks > :not(header):not(footer) div.clarte-estab__name, body .wp-site-blocks > div.clarte-estab__name{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) a.clarte-estab__cta, body .wp-site-blocks > a.clarte-estab__cta{font-weight:700!important}
+body .wp-site-blocks > :not(header):not(footer) div.clarte-ff-others > h2, body .wp-site-blocks > div.clarte-ff-others > h2{font-weight:600!important;color:#000!important}
+body .wp-site-blocks > :not(header):not(footer) section.clarte-blog-hero > h1, body .wp-site-blocks > section.clarte-blog-hero > h1{font-weight:400!important;color:#000!important}
+body .wp-site-blocks > :not(header):not(footer) button.on, body .wp-site-blocks > button.on{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) .clarte-filters .clarte-opt__label, body .wp-site-blocks > .clarte-filters .clarte-opt__label{color:#000!important}
+body .wp-site-blocks > :not(header):not(footer) .clarte-filters .clarte-acc__head, body .wp-site-blocks > .clarte-filters .clarte-acc__head{font-weight:600!important;color:#000!important}
+body .wp-site-blocks > :not(header):not(footer) .clarte-filters .clarte-acc__body[data-group=domaine]>.clarte-opt:has(input:checked) .clarte-opt__label, body .wp-site-blocks > .clarte-filters .clarte-acc__body[data-group=domaine]>.clarte-opt:has(input:checked) .clarte-opt__label{font-weight:700!important}
+body .wp-site-blocks > :not(header):not(footer) .clarte-filters label.clarte-opt, body .wp-site-blocks > .clarte-filters label.clarte-opt{font-weight:400!important}
+
+/* Blog : page liste et articles (13/12/2026) */
+body .wp-site-blocks > :not(header):not(footer) div.clarte-article.clarte-art-main > h1, body .wp-site-blocks > div.clarte-article.clarte-art-main > h1{font-weight:700!important;color:#000!important}
+body .wp-site-blocks > :not(header):not(footer) div.clarte-bcard__body > h3, body .wp-site-blocks > div.clarte-bcard__body > h3{font-weight:600!important;color:#000!important}
+body .wp-site-blocks > :not(header):not(footer) div.clarte-bfeat__body > h2, body .wp-site-blocks > div.clarte-bfeat__body > h2{font-weight:600!important;color:#000!important}
+body .wp-site-blocks > :not(header):not(footer) span.clarte-bcard__more, body .wp-site-blocks > span.clarte-bcard__more{font-weight:600!important}
+body .wp-site-blocks > :not(header):not(footer) p.eb, body .wp-site-blocks > p.eb{font-weight:600!important}
+/* Fiches métiers : titres noirs, même style que les pages domaines (19/12/2026). */
+body.single-metier .clarte-article__body h2{font-size:24px!important;font-weight:600!important;color:#000!important;line-height:1.3;margin:40px 0 14px!important}
+body.single-metier .clarte-article__body h2:first-child{margin-top:0!important}
+body.single-metier .clarte-article__body h3{font-size:19px!important;font-weight:600!important;color:#000!important;line-height:1.35;margin:28px 0 10px!important}
+@media (max-width:700px){body.single-metier .clarte-article__body h2{font-size:21px!important}}
+
+body.single-metier .p2-metier-cta{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;background:#fff;border:1px solid #e3e8e5;border-left:3px solid #234D38;border-radius:8px;padding:12px 16px;margin:14px 0 22px}
+body.single-metier .p2-metier-cta strong{font-size:15px;font-weight:600;color:#000}
+body.single-metier .p2-metier-cta span{display:none}
+body.single-metier .p2-metier-cta__btn{background:transparent;color:#234D38!important;font-weight:600;font-size:14px;padding:0;text-decoration:underline!important;text-underline-offset:3px;white-space:nowrap}
+body.single-metier .p2-metier-cta__btn:hover{color:#1a3a2a!important}

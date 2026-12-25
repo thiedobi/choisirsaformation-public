@@ -1,0 +1,57 @@
+/* Typographie épurée et aérée — validée le 24/12/2026. Pour annuler : retirer inc/typo-epuree.php dans functions.php. */
+html body:not(#a#b) h1{font-size:32px!important;font-weight:500!important;line-height:1.25!important;margin-bottom:22px!important;letter-spacing:-.005em}
+html body:not(#a#b) .p2-hero h1{font-size:48px!important;font-weight:600!important}
+html body:not(#a#b) h1 *{font-size:inherit!important;font-weight:inherit!important}
+html body:not(#a#b) h2:not(footer h2){font-size:23px!important;font-weight:500!important;line-height:1.3!important;margin-bottom:16px!important}
+html body:not(#a#b) h3:not(footer h3){font-size:16px!important;font-weight:500!important;line-height:1.4!important;margin-bottom:8px!important}
+html body:not(#a#b) .csf-etape.cle h3{font-size:19px!important;font-weight:600!important}
+html body:not(#a#b) .mk-ec-b h2, html body:not(#a#b) .clarte-ct-panel h2{font-size:18px!important}
+html body:not(#a#b) strong:not(footer strong), html body:not(#a#b) label, html body:not(#a#b) .p2-dcell h3{font-weight:500!important}
+html body:not(#a#b) :is(.p2v-art p,.p2v-art li,p.p2v-intro,.mk-ec-b p,.clarte-bnoresult,.csf-sec-txt,.p2-404-sub,.p2-chapo,.p2-cta__text,.p2-sub,.p2m-vide,.entry-content>p.wp-block-paragraph,.csf-txt p){font-size:15px!important}
+html body:not(#a#b) :is(p,li):not(header *):not(footer *):not(nav *):not([class*="menu"]):not([class*="menu"] *):not(#wpadminbar *){line-height:1.85!important}
+html body:not(#a#b) .mk-band, html body:not(#a#b) .csf-metiers, html body:not(#a#b) .csf-art{padding-top:80px!important;padding-bottom:80px!important}
+html body:not(#a#b) .clarte-ab-hero{padding-top:84px!important;padding-bottom:84px!important}
+html body:not(#a#b) .csf-etape:not(.fin){padding-bottom:42px!important}
+html body:not(#a#b) .p2-dcell{padding:32px!important}
+html body:not(#a#b) a.csf-met{padding:28px!important;gap:12px!important}
+html body:not(#a#b) .csf-met-g, html body:not(#a#b) .csf-art-g{gap:28px!important;margin-top:40px!important}
+html body:not(#a#b) .p2-sec-head{margin-bottom:40px!important}
+html body:not(#a#b) .mk .mk-ec-infos{gap:48px!important}
+html body:not(#a#b) .mk .mk-ec-two{gap:72px!important}
+html body:not(#a#b) .clarte-ct-card{padding:40px!important}
+html body:not(#a#b) .clarte-field{margin-bottom:22px!important}
+html body.single:not(#a#b) .entry-content h2, html body:not(#a#b) .p2a h2{margin-top:48px!important}
+html body.single:not(#a#b) .entry-content p, html body:not(#a#b) .p2a p{margin-bottom:20px}
+@media (max-width:999px){html body:not(#a#b) .mk .mk-ec-two{gap:40px!important}}
+@media (max-width:719px){
+ html body:not(#a#b) h1{font-size:25px!important}
+ html body:not(#a#b) .p2-hero h1{font-size:32px!important}
+ html body:not(#a#b) h2:not(footer h2){font-size:20px!important}
+ html body:not(#a#b) h3:not(footer h3){font-size:15px!important}
+ html body:not(#a#b) .csf-etape.cle h3{font-size:17px!important}
+ html body:not(#a#b) .mk-band, html body:not(#a#b) .csf-metiers, html body:not(#a#b) .csf-art{padding-top:52px!important;padding-bottom:52px!important}
+ html body:not(#a#b) .clarte-ab-hero{padding-top:48px!important;padding-bottom:48px!important}
+ html body:not(#a#b) .csf-etape:not(.fin){padding-bottom:32px!important}
+ html body:not(#a#b) .p2-dcell, html body:not(#a#b) a.csf-met{padding:18px!important}
+ html body:not(#a#b) .csf-met-g, html body:not(#a#b) .csf-art-g{gap:16px!important;margin-top:28px!important}
+ html body:not(#a#b) .clarte-ct-card{padding:24px!important}
+}
+
+/* Fiche école d'exemple */
+.csf-ex-avis{margin:0 0 20px;padding:14px 18px;border-left:4px solid #347454;background:#E7F3EC;font-size:14px}
+.csf-ex-avis a{color:#234D38;font-weight:600}
+.csf-ex-lien{color:#234D38;font-weight:600}
+.csf-ex-note{font-size:12px;color:#5B6660}
+body.page .p2-ec-sec-body h3, body.page .p2-ff-section h3{margin:28px 0 10px}
+
+body .csf-ex-form fieldset{display:contents}
+body .csf-ex-form button[type=submit]{opacity:.55;cursor:not-allowed}
+body .csf-ex-form input:disabled, body .csf-ex-form select:disabled{cursor:not-allowed}
+
+body img.csf-ex-logo{display:block;width:100%!important;height:100%!important;object-fit:contain;background:#fff;opacity:1!important}
+body .mk img.csf-ex-mini{display:block;width:64px;height:64px;margin:16px 0 0;border:1px solid #eee;opacity:1!important}
+
+body .mk a.csf-cta-btn{display:inline-block;padding:16px 32px;background:#234D38;color:#fff;font-weight:600;text-decoration:none;box-sizing:border-box}
+body .mk a.csf-cta-btn:hover{background:#347454;color:#fff}
+@media (max-width:719px){body .mk a.csf-cta-btn{display:block;width:100%}}
+body .mk p.csf-cta-hero{max-width:none;margin:24px auto 0;text-align:center}
