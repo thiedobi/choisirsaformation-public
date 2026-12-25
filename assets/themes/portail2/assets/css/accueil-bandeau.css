@@ -19,7 +19,7 @@
 	content: ""; position: absolute; top: 0; bottom: 0; left: calc(50% - 50vw); width: 100vw; z-index: -1;
 	background:
 		linear-gradient(180deg, rgba(6, 26, 19, .62) 0%, rgba(24,53,38, .80) 55%, rgba(24,53,38, .92) 100%),
-		url("https://choisirsaformation.com/assets/themes/portail2/assets/img/banniere-accueil-choisirsaformation.jpg?v=20261224") center 8% / cover no-repeat,
+		url("https://choisirsaformation.com/assets/themes/portail2/assets/img/banniere-orientation-apres-bac-dakar.webp") center 8% / cover no-repeat,
 		#183526;
 }
 .p2-hero::after {
@@ -69,7 +69,7 @@
 		bottom: auto; height: 318px;
 		background:
 			linear-gradient(180deg, rgba(6, 26, 19, .18) 0%, rgba(6, 26, 19, .50) 42%, rgba(24,53,38, .95) 100%),
-			url("https://choisirsaformation.com/assets/themes/portail2/assets/img/banniere-accueil-choisirsaformation.jpg?v=20261224") 75% 10% / cover no-repeat,
+			url("https://choisirsaformation.com/assets/themes/portail2/assets/img/banniere-orientation-apres-bac-dakar.webp") 75% 10% / cover no-repeat,
 			#183526;
 		border-radius: 0 0 26px 26px;
 	}

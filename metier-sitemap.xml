@@ -1,6 +1,98 @@
 <?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type="text/xsl" href="https://choisirsaformation.com/main-sitemap.xsl"?>
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 	<url>
+		<loc>https://choisirsaformation.com/metier/statisticien-economiste/</loc>
+		<lastmod>2026-12-25T21:12:08+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://choisirsaformation.com/metier/ingenieur-pedagogique/</loc>
+		<lastmod>2026-12-25T21:12:08+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://choisirsaformation.com/metier/gestionnaire-de-stocks/</loc>
+		<lastmod>2026-12-25T21:12:08+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://choisirsaformation.com/metier/transitaire/</loc>
+		<lastmod>2026-12-25T21:12:08+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://choisirsaformation.com/metier/gestionnaire-portefeuille-microfinance/</loc>
+		<lastmod>2026-12-25T21:12:08+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://choisirsaformation.com/metier/orthophoniste/</loc>
+		<lastmod>2026-12-25T21:12:08+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://choisirsaformation.com/metier/professeur-eps/</loc>
+		<lastmod>2026-12-25T21:12:08+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://choisirsaformation.com/metier/directeur-agence-microfinance/</loc>
+		<lastmod>2026-12-25T21:12:08+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://choisirsaformation.com/metier/analyste-politique/</loc>
+		<lastmod>2026-12-25T21:12:07+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://choisirsaformation.com/metier/charge-projet-developpement/</loc>
+		<lastmod>2026-12-25T21:12:07+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://choisirsaformation.com/metier/charge-plaidoyer/</loc>
+		<lastmod>2026-12-25T21:12:07+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://choisirsaformation.com/metier/acheteur/</loc>
+		<lastmod>2026-12-25T21:12:07+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://choisirsaformation.com/metier/agent-credit-microfinance/</loc>
+		<lastmod>2026-12-25T21:12:07+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://choisirsaformation.com/metier/approvisionneur/</loc>
+		<lastmod>2026-12-25T21:12:07+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://choisirsaformation.com/metier/controleur-de-gestion/</loc>
+		<lastmod>2026-12-25T21:11:36+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://choisirsaformation.com/metier/auditeur/</loc>
+		<lastmod>2026-12-25T21:11:36+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://choisirsaformation.com/metier/expert-comptable/</loc>
+		<lastmod>2026-12-25T21:11:36+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://choisirsaformation.com/metier/tresorier-entreprise/</loc>
+		<lastmod>2026-12-25T21:11:36+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://choisirsaformation.com/metier/charge-relations-internationales/</loc>
+		<lastmod>2026-12-25T21:11:36+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://choisirsaformation.com/metier/professeur-lycee-college/</loc>
+		<lastmod>2026-12-25T21:11:36+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://choisirsaformation.com/metier/specialiste-finance-islamique/</loc>
+		<lastmod>2026-12-25T21:11:36+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://choisirsaformation.com/metier/ingenieur-energies-renouvelables/</loc>
+		<lastmod>2026-12-25T21:11:36+00:00</lastmod>
+	</url>
+	<url>
+		<loc>https://choisirsaformation.com/metier/analyste-risques/</loc>
+		<lastmod>2026-12-25T21:11:35+00:00</lastmod>
+	</url>
+	<url>
 		<loc>https://choisirsaformation.com/metier/receptionniste-hotel/</loc>
 		<lastmod>2026-12-19T14:22:19+00:00</lastmod>
 	</url>
@@ -181,23 +273,11 @@
 		<lastmod>2026-12-19T14:22:18+00:00</lastmod>
 	</url>
 	<url>
-		<loc>https://choisirsaformation.com/metier/gestionnaire-de-stocks/</loc>
-		<lastmod>2026-12-19T14:22:18+00:00</lastmod>
-	</url>
-	<url>
-		<loc>https://choisirsaformation.com/metier/acheteur/</loc>
-		<lastmod>2026-12-19T14:22:18+00:00</lastmod>
-	</url>
-	<url>
 		<loc>https://choisirsaformation.com/metier/responsable-logistique/</loc>
 		<lastmod>2026-12-19T14:22:18+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://choisirsaformation.com/metier/declarant-en-douane/</loc>
-		<lastmod>2026-12-19T14:22:18+00:00</lastmod>
-	</url>
-	<url>
-		<loc>https://choisirsaformation.com/metier/transitaire/</loc>
 		<lastmod>2026-12-19T14:22:18+00:00</lastmod>
 	</url>
 	<url>
@@ -262,18 +342,6 @@
 	</url>
 	<url>
 		<loc>https://choisirsaformation.com/metier/gestionnaire-projets-culturels/</loc>
-		<lastmod>2026-12-19T14:22:18+00:00</lastmod>
-	</url>
-	<url>
-		<loc>https://choisirsaformation.com/metier/agent-credit-microfinance/</loc>
-		<lastmod>2026-12-19T14:22:18+00:00</lastmod>
-	</url>
-	<url>
-		<loc>https://choisirsaformation.com/metier/gestionnaire-portefeuille-microfinance/</loc>
-		<lastmod>2026-12-19T14:22:18+00:00</lastmod>
-	</url>
-	<url>
-		<loc>https://choisirsaformation.com/metier/specialiste-finance-islamique/</loc>
 		<lastmod>2026-12-19T14:22:18+00:00</lastmod>
 	</url>
 	<url>
@@ -397,10 +465,6 @@
 		<lastmod>2026-12-19T14:22:18+00:00</lastmod>
 	</url>
 	<url>
-		<loc>https://choisirsaformation.com/metier/orthophoniste/</loc>
-		<lastmod>2026-12-19T14:22:18+00:00</lastmod>
-	</url>
-	<url>
 		<loc>https://choisirsaformation.com/metier/medecin-reproduction/</loc>
 		<lastmod>2026-12-19T14:22:18+00:00</lastmod>
 	</url>
@@ -470,10 +534,6 @@
 	</url>
 	<url>
 		<loc>https://choisirsaformation.com/metier/technicien-energie-solaire/</loc>
-		<lastmod>2026-12-19T14:22:18+00:00</lastmod>
-	</url>
-	<url>
-		<loc>https://choisirsaformation.com/metier/ingenieur-energies-renouvelables/</loc>
 		<lastmod>2026-12-19T14:22:18+00:00</lastmod>
 	</url>
 	<url>
@@ -697,10 +757,6 @@
 		<lastmod>2026-12-19T14:22:18+00:00</lastmod>
 	</url>
 	<url>
-		<loc>https://choisirsaformation.com/metier/professeur-eps/</loc>
-		<lastmod>2026-12-19T14:22:18+00:00</lastmod>
-	</url>
-	<url>
 		<loc>https://choisirsaformation.com/metier/gestionnaire-equipements-sportifs/</loc>
 		<lastmod>2026-12-19T14:22:18+00:00</lastmod>
 	</url>
@@ -734,10 +790,6 @@
 	</url>
 	<url>
 		<loc>https://choisirsaformation.com/metier/caissier-microfinance/</loc>
-		<lastmod>2026-12-19T14:22:18+00:00</lastmod>
-	</url>
-	<url>
-		<loc>https://choisirsaformation.com/metier/directeur-agence-microfinance/</loc>
 		<lastmod>2026-12-19T14:22:18+00:00</lastmod>
 	</url>
 	<url>
@@ -822,10 +874,6 @@
 	</url>
 	<url>
 		<loc>https://choisirsaformation.com/metier/charge-accompagnement-entreprises/</loc>
-		<lastmod>2026-12-19T14:22:18+00:00</lastmod>
-	</url>
-	<url>
-		<loc>https://choisirsaformation.com/metier/approvisionneur/</loc>
 		<lastmod>2026-12-19T14:22:18+00:00</lastmod>
 	</url>
 	<url>
@@ -1089,18 +1137,6 @@
 		<lastmod>2026-12-19T14:22:17+00:00</lastmod>
 	</url>
 	<url>
-		<loc>https://choisirsaformation.com/metier/controleur-de-gestion/</loc>
-		<lastmod>2026-12-19T14:22:17+00:00</lastmod>
-	</url>
-	<url>
-		<loc>https://choisirsaformation.com/metier/auditeur/</loc>
-		<lastmod>2026-12-19T14:22:17+00:00</lastmod>
-	</url>
-	<url>
-		<loc>https://choisirsaformation.com/metier/expert-comptable/</loc>
-		<lastmod>2026-12-19T14:22:17+00:00</lastmod>
-	</url>
-	<url>
 		<loc>https://choisirsaformation.com/metier/fiscaliste/</loc>
 		<lastmod>2026-12-19T14:22:17+00:00</lastmod>
 	</url>
@@ -1114,14 +1150,6 @@
 	</url>
 	<url>
 		<loc>https://choisirsaformation.com/metier/analyste-financier/</loc>
-		<lastmod>2026-12-19T14:22:17+00:00</lastmod>
-	</url>
-	<url>
-		<loc>https://choisirsaformation.com/metier/tresorier-entreprise/</loc>
-		<lastmod>2026-12-19T14:22:17+00:00</lastmod>
-	</url>
-	<url>
-		<loc>https://choisirsaformation.com/metier/statisticien-economiste/</loc>
 		<lastmod>2026-12-19T14:22:17+00:00</lastmod>
 	</url>
 	<url>
@@ -1177,19 +1205,7 @@
 		<lastmod>2026-12-19T14:22:17+00:00</lastmod>
 	</url>
 	<url>
-		<loc>https://choisirsaformation.com/metier/charge-relations-internationales/</loc>
-		<lastmod>2026-12-19T14:22:17+00:00</lastmod>
-	</url>
-	<url>
-		<loc>https://choisirsaformation.com/metier/analyste-politique/</loc>
-		<lastmod>2026-12-19T14:22:17+00:00</lastmod>
-	</url>
-	<url>
 		<loc>https://choisirsaformation.com/metier/charge-programmes-droits-humains/</loc>
-		<lastmod>2026-12-19T14:22:17+00:00</lastmod>
-	</url>
-	<url>
-		<loc>https://choisirsaformation.com/metier/charge-projet-developpement/</loc>
 		<lastmod>2026-12-19T14:22:17+00:00</lastmod>
 	</url>
 	<url>
@@ -1349,10 +1365,6 @@
 		<lastmod>2026-12-19T14:22:17+00:00</lastmod>
 	</url>
 	<url>
-		<loc>https://choisirsaformation.com/metier/professeur-lycee-college/</loc>
-		<lastmod>2026-12-19T14:22:17+00:00</lastmod>
-	</url>
-	<url>
 		<loc>https://choisirsaformation.com/metier/instituteur/</loc>
 		<lastmod>2026-12-19T14:22:17+00:00</lastmod>
 	</url>
@@ -1386,10 +1398,6 @@
 	</url>
 	<url>
 		<loc>https://choisirsaformation.com/metier/professeur-langues/</loc>
-		<lastmod>2026-12-19T14:22:17+00:00</lastmod>
-	</url>
-	<url>
-		<loc>https://choisirsaformation.com/metier/ingenieur-pedagogique/</loc>
 		<lastmod>2026-12-19T14:22:17+00:00</lastmod>
 	</url>
 	<url>
@@ -1469,19 +1477,11 @@
 		<lastmod>2026-12-19T14:22:17+00:00</lastmod>
 	</url>
 	<url>
-		<loc>https://choisirsaformation.com/metier/charge-plaidoyer/</loc>
-		<lastmod>2026-12-19T14:22:17+00:00</lastmod>
-	</url>
-	<url>
 		<loc>https://choisirsaformation.com/metier/courtier-en-assurance/</loc>
 		<lastmod>2026-12-19T14:22:17+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://choisirsaformation.com/metier/souscripteur-assurance/</loc>
-		<lastmod>2026-12-19T14:22:17+00:00</lastmod>
-	</url>
-	<url>
-		<loc>https://choisirsaformation.com/metier/analyste-risques/</loc>
 		<lastmod>2026-12-19T14:22:17+00:00</lastmod>
 	</url>
 	<url>
