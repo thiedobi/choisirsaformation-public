@@ -164,7 +164,7 @@
     if (!PS_AC.box || !PS_AC.input) return;
     var data = window.p2Domaines || [];
     var q = psFoldJs(PS_AC.input.value.trim());
-    if (q.length < 2 || !data.length) { psAcHide(); return; }
+    if (q.length < 1 || !data.length) { psAcHide(); return; }
     var res = [];
     data.forEach(function (d) {
       var k = psFoldJs(d.nom), sc = 0;

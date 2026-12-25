@@ -49,3 +49,30 @@ html.p2-motion .csf-fondu.is-in{opacity:1;transform:none}
 
 html body main .csf-art .csf-art-g.csf-art-g>.clarte-bcard{margin:0!important}
 .csf-art .csf-art-g::-webkit-scrollbar{display:none}
+
+/* ---------- Cartes des fiches métiers : même modèle partout ---------- */
+html body:not(#a#b) .csf-cm-g a.csf-cm{display:flex;flex-direction:column;align-items:flex-start;gap:0!important;padding:24px!important;border:1px solid #E5E5E0;background:#fff;text-decoration:none;transition:border-color .2s}
+html body:not(#a#b) .csf-cm-g a.csf-cm:hover,html body:not(#a#b) .csf-cm-g a.csf-cm:focus-visible{border-color:#347454}
+html body:not(#a#b) .csf-cm-g a.csf-cm .csf-cm-d{font-size:12px;font-weight:400;line-height:1.4;color:#234D38;margin:0 0 8px}
+html body:not(#a#b) .csf-cm-g a.csf-cm h3{margin:0 0 12px!important;line-height:1.35}
+html body:not(#a#b) .csf-cm-t{display:-webkit-box!important;-webkit-box-orient:vertical;-webkit-line-clamp:3;line-clamp:3;overflow:hidden;margin:0 0 18px!important;padding:0;font-size:15px!important;line-height:1.65!important;color:#555!important}
+html body:not(#a#b) .csf-cm-n{margin:0 0 6px}
+html body:not(#a#b) .csf-cm-n>span{display:inline-block;background:#E7F3ED;color:#234D38;font-size:12px;font-weight:600;line-height:1.6;padding:4px 12px}
+html body:not(#a#b) .csf-cm-b{align-self:flex-end;justify-self:end;margin-top:auto;font-size:13px;font-weight:400;line-height:1.3;color:#6e6e6e}
+html body:not(#a#b) a:hover .csf-cm-b,html body:not(#a#b) a:focus-visible .csf-cm-b{text-decoration:underline}
+/* Sur une même rangée, titres, textes, niveaux et boutons sont alignés. */
+@supports (grid-template-rows:subgrid){html body:not(#a#b) .csf-cm-g a.csf-cm{display:grid;grid-row:span 5;grid-template-rows:subgrid;row-gap:0!important;justify-items:start;align-items:start}}
+@media (max-width:640px){html body:not(#a#b) .csf-cm-g{grid-template-columns:1fr!important}html body:not(#a#b) .csf-cm-g a.csf-cm{padding:18px!important}}
+html body:not(#a#b) .p2v-artc{display:flex;flex-direction:column}
+html body:not(#a#b) .p2v-artc .b{display:flex;flex-direction:column;align-items:flex-start;flex:1}
+
+/* ---------- Suggestions des barres de recherche ---------- */
+.csf-sg-h{position:relative}
+.p2-hsearch.open{overflow:visible}
+.csf-sg{position:absolute;top:calc(100% + 6px);left:0;right:0;z-index:60;box-sizing:border-box;max-height:min(420px,56vh);overflow-y:auto;padding:8px 0;background:#fff;border:1px solid #DCE2DD;box-shadow:0 14px 32px rgba(15,35,25,.16);text-align:left}
+.csf-sg[hidden]{display:none}
+html body:not(#a#b) .csf-sg .csf-sg-t{display:block;padding:8px 18px 4px;font-size:12px;font-weight:400;line-height:1.4;color:#6e6e6e}
+html body:not(#a#b) .csf-sg a{display:block;padding:10px 18px;font-size:15px;font-weight:400;line-height:1.4;color:#111;text-decoration:none}
+html body:not(#a#b) .csf-sg a b{font-weight:600;color:#234D38}
+html body:not(#a#b) .csf-sg a:hover,html body:not(#a#b) .csf-sg a.on{background:#E7F3ED}
+@media (min-width:1024px){.p2-hsearch .csf-sg{left:auto;width:340px}}
