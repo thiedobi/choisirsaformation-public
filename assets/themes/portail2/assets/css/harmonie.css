@@ -1,0 +1,47 @@
+/* Échelle : page 32, partie 20, encart 15, texte 15, petit texte 12 */
+html body:not(#a#b#c#d#e) main h1:not(.p2-hero h1){font-size:32px!important}
+html body:not(#a#b#c#d#e) main h2{font-size:20px!important}
+html body:not(#a#b#c#d#e) main :is(h3,h4,.p2v-sub b,.p2v-artc b,.csf-card-m,.ez-toc-title){font-size:15px!important;line-height:1.4!important}
+html body:not(#a#b#c#d#e) main :is(p,li,dd,summary,td,.az-list a):not(.p2-hero *){font-size:15px!important;line-height:1.85!important}
+html body:not(#a#b#c#d#e) main :is(p,li,dd):not(.p2-hero *,[class*="hero"] *,.csf-card *,.clarte-ct-card *,.csf-card-m){color:#4a4a4a!important;font-weight:400!important}
+html body:not(#a#b#c#d#e#f) main :is(.p2-count,.p2-dcell p,.csf-cm-d,.csf-cm-t,.csf-cm-n,.csf-cm-n>span,.csf-cm-b,.csf-met-n,.p2v-sub :is(span,small,em),.clarte-bcard__body span){font-size:12px!important}
+html body:not(#a#b#c#d#e#f) main :is(.csf-cm-t,.p2-count){line-height:1.6!important}
+/* Fiches métiers identiques partout */
+html body:not(#a#b#c#d#e) main .csf-cm-g{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+html body:not(#a#b#c#d#e) main a.csf-cm .csf-cm-t{color:#555!important}
+/* Mise en page aérée */
+html body:not(#a#b#c#d#e) main :is(.p2-band,.csf-art,.csf-metiers,.clarte-ab-band){padding-top:80px!important;padding-bottom:80px!important}
+html body:not(#a#b#c#d#e) main :is(.csf-cm-g,.csf-met-g,.csf-art-g){gap:40px!important;margin-top:56px!important}
+html body:not(#a#b#c#d#e) main .p2-dgrid{margin-top:56px!important}
+html body:not(#a#b#c#d#e) main :is(a.csf-cm,a.csf-met){padding:36px!important;border-color:#ECECE8!important}
+html body:not(#a#b#c#d#e) main :is(a.csf-cm,a.csf-met):is(:hover,:focus-visible){border-color:#347454!important}
+html body:not(#a#b#c#d#e) main .p2-dcell{padding:40px!important}
+html body:not(#a#b#c#d#e) main h2{margin-bottom:20px!important}
+html body:not(#a#b#c#d#e) main :is(p,li):not(.p2-hero *){max-width:680px}
+@media(max-width:1000px){html body:not(#a#b#c#d#e) main .csf-cm-g{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
+@media(max-width:719px){html body:not(#a#b#c#d#e) main :is(.p2-band,.csf-art,.csf-metiers,.clarte-ab-band){padding-top:48px!important;padding-bottom:48px!important}html body:not(#a#b#c#d#e) main :is(.csf-cm-g,.csf-met-g,.csf-art-g){gap:20px!important;margin-top:32px!important}html body:not(#a#b#c#d#e) main :is(a.csf-cm,a.csf-met,.p2-dcell){padding:22px!important}}
+@media(max-width:640px){html body:not(#a#b#c#d#e) main .csf-cm-g{grid-template-columns:1fr!important}}
+/* Écoles : encarts empilés */
+html body .wp-site-blocks>header{z-index:1000!important}
+html body.page .wp-site-blocks:has(.mk-ec-infos)>header{background-color:#F6F4EE!important}
+html body:has(.mk-ec-infos),html body:has(.mk-ec-infos) :is(.wp-site-blocks,main,.mk){overflow:visible!important}
+html body:not(#a#b#c#d#e) main section.mk-ec-blanc:has(.mk-ec-infos){background:#fff!important;padding-top:96px!important;padding-bottom:96px!important;overflow:visible!important}
+html body:not(#a#b#c#d#e) main .mk-ec-two{display:block!important;overflow:visible!important}
+html body:not(#a#b#c#d#e) main .mk-ec-two>.mk-ec-infos{display:block!important;max-width:640px!important;margin:0 auto!important;overflow:visible!important}
+html body:not(#a#b#c#d#e) main .mk-ec-infos>.mk-ec-b{position:sticky!important;top:140px!important;background:#F6F4EE!important;border-radius:12px!important;padding:48px!important;margin:0 0 72px!important;height:300px;box-sizing:border-box;transform-origin:center top}
+html body:not(#a#b#c#d#e) main .mk-ec-infos>.mk-ec-b:last-child{margin-bottom:0!important}
+html body:not(#a#b#c#d#e) main .mk-ec-b :is(h2,p){opacity:1!important;transform:none!important;text-align:left!important}
+html body:not(#a#b#c#d#e) main .mk-ec-b h2{margin:24px 0 20px!important}
+html body:not(#a#b#c#d#e) main .csf-ec-ic{display:block;width:48px;height:48px;color:#347454}
+html body:not(#a#b#c#d#e) main .mk-soon{max-width:640px!important;margin:0 auto!important;text-align:center}
+html body:not(#a#b#c#d#e) main .mk-soon p{margin:16px auto 0!important;text-align:center!important}
+html body:not(#a#b#c#d#e) main .mk-soon p.csf-ec-cta a{display:inline-block;margin-top:16px;padding:14px 36px;background:#234D38;color:#fff;font-weight:600;text-decoration:none}
+html body:not(#a#b#c#d#e#f) main .mk-soon p.csf-ec-mail{font-size:12px!important}
+@media(max-width:719px){html body:not(#a#b#c#d#e) main .mk-ec-infos>.mk-ec-b{top:90px!important;padding:28px!important;height:360px;margin-bottom:64px!important}}
+@media(prefers-reduced-motion:reduce){html body:not(#a#b#c#d#e) main .mk-ec-infos>.mk-ec-b{position:static!important;height:auto;margin-bottom:24px!important}}
+html body:not(#a#b#c#d#e) main .clarte-ab-band p.wp-block-paragraph + p.wp-block-paragraph{margin-top:20px!important}
+html body:not(#a#b#c#d#e) main .clarte-ab-cta p.wp-block-paragraph{color:#fff!important}
+html body:not(#a#b#c#d#e) main :is(.az-bar a,summary a,.p2v-toc a,a.csf-card-b,.clarte-ab-values a,.wp-block-button__link){font-size:15px!important}
+html body:not(#a#b#c#d#e#f) main .clarte-ct-inforow :is(.l,.v,.v b){font-size:12px!important}
+html body:not(#a#b#c#d#e#f) main .p2-band>.wp-block-group{padding-top:0!important;padding-bottom:0!important}
+html body:not(#a#b#c#d#e#f) main p.csf-ex-lien{text-align:center;margin:16px auto 0!important;font-size:12px!important}html body:not(#a#b#c#d#e#f) main p.csf-ex-lien a{color:#234D38;text-decoration:underline}

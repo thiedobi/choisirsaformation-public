@@ -25,7 +25,7 @@
 
 	/* Fondu : seulement ce qui est sous l'écran au chargement ; sans JavaScript, rien n'est masqué. */
 	var BLOCS = 'h2,h3,h4,p,ul,ol,dl,table,figure,blockquote,details,form,a:has(h3),a:has(b),article,.csf-art-g,.csf-card,.clarte-ct-card,.clarte-ab-val,.clarte-ab-audcard,.p2v-mcol,.p2v-ec,.p2-bn';
-	var SAUF = '.p2-hero,.csf-etape,.p2-anim,.p2-quiz,.csf-ck,.p2-drawer,[hidden],[aria-live],nav,dialog';
+	var SAUF = '.p2-hero,.csf-etape,.mk-ec-infos,.p2-anim,.p2-quiz,.csf-ck,.p2-drawer,[hidden],[aria-live],nav,dialog';
 	function fondu() {
 		var html = document.documentElement;
 		if (!html.classList.contains('p2-motion') || !('IntersectionObserver' in window)) { return; }

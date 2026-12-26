@@ -26,12 +26,16 @@
 		</image:image>
 	</url>
 	<url>
+		<loc>https://choisirsaformation.com/formations/</loc>
+		<lastmod>2026-12-26T18:26:21+00:00</lastmod>
+	</url>
+	<url>
 		<loc>https://choisirsaformation.com/ecoles/</loc>
-		<lastmod>2026-12-26T15:48:25+00:00</lastmod>
+		<lastmod>2026-12-26T18:15:44+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://choisirsaformation.com/a-propos/</loc>
-		<lastmod>2026-12-26T15:42:12+00:00</lastmod>
+		<lastmod>2026-12-26T18:15:44+00:00</lastmod>
 		<image:image>
 			<image:loc>https://choisirsaformation.com/assets/themes/portail2/assets/img/etudiant-livres-bibliotheque.webp</image:loc>
 		</image:image>
@@ -44,10 +48,6 @@
 		<image:image>
 			<image:loc>https://choisirsaformation.com/assets/themes/portail2/assets/img/diplomee-toge-bibliotheque.webp</image:loc>
 		</image:image>
-	</url>
-	<url>
-		<loc>https://choisirsaformation.com/formations/</loc>
-		<lastmod>2026-12-26T15:40:10+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://choisirsaformation.com/domaines/</loc>
