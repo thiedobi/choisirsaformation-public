@@ -142,3 +142,4 @@
 .p2m-q input:focus,.p2m-f select:focus{outline:0;border-color:#347454}
 .p2m-n{align-self:center}
 @media (max-width:700px){.p2m-f select{flex:1 1 100%}}
+.p2v-dip{overflow-x:auto}.p2v-dip table{width:100%;border-collapse:collapse;font-size:15px}.p2v-dip th,.p2v-dip td{text-align:left;padding:10px 12px;border-bottom:1px solid #E3E6E2;vertical-align:top}.p2v-dip th{background:#F3F8F5}.p2v-src{font-size:13px;color:#666;margin-top:16px}

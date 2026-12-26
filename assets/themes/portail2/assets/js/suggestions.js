@@ -118,7 +118,7 @@
 			if (box.hidden) { return; }
 			if (e.key === 'ArrowDown') { e.preventDefault(); viser((actif + 1) % choix.length); }
 			else if (e.key === 'ArrowUp') { e.preventDefault(); viser((actif - 1 + choix.length) % choix.length); }
-			else if (e.key === 'Enter' && actif > -1) { e.preventDefault(); location.href = choix[actif].url; }
+			else if (e.key === 'Enter' && actif > -1) { e.preventDefault(); box.querySelectorAll('a')[actif].click(); }
 			else if (e.key === 'Escape') { e.stopPropagation(); fermer(); }
 			else if (e.key === 'Tab') { fermer(); }
 		});

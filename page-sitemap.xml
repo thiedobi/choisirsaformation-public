@@ -2,9 +2,9 @@
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd http://www.google.com/schemas/sitemap-image/1.1 http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 	<url>
 		<loc>https://choisirsaformation.com/</loc>
-		<lastmod>2026-12-26T00:27:42+00:00</lastmod>
+		<lastmod>2026-12-26T14:35:57+00:00</lastmod>
 		<image:image>
-			<image:loc>https://choisirsaformation.com/assets/themes/portail2/assets/img/etudiants-discussion-campus.webp</image:loc>
+			<image:loc>https://choisirsaformation.com/assets/themes/portail2/assets/img/etudiants-livre-bibliotheque.webp</image:loc>
 		</image:image>
 		<image:image>
 			<image:loc>https://choisirsaformation.com/assets/uploads/2026/12/choisir-formation-apres-bac-senegal-1024x538.webp</image:loc>
@@ -26,8 +26,12 @@
 		</image:image>
 	</url>
 	<url>
+		<loc>https://choisirsaformation.com/ecoles/</loc>
+		<lastmod>2026-12-26T15:48:25+00:00</lastmod>
+	</url>
+	<url>
 		<loc>https://choisirsaformation.com/a-propos/</loc>
-		<lastmod>2026-12-26T00:29:41+00:00</lastmod>
+		<lastmod>2026-12-26T15:42:12+00:00</lastmod>
 		<image:image>
 			<image:loc>https://choisirsaformation.com/assets/themes/portail2/assets/img/etudiant-livres-bibliotheque.webp</image:loc>
 		</image:image>
@@ -42,12 +46,8 @@
 		</image:image>
 	</url>
 	<url>
-		<loc>https://choisirsaformation.com/ecoles/</loc>
-		<lastmod>2026-12-26T00:29:40+00:00</lastmod>
-	</url>
-	<url>
 		<loc>https://choisirsaformation.com/formations/</loc>
-		<lastmod>2026-12-26T00:29:39+00:00</lastmod>
+		<lastmod>2026-12-26T15:40:10+00:00</lastmod>
 	</url>
 	<url>
 		<loc>https://choisirsaformation.com/domaines/</loc>
