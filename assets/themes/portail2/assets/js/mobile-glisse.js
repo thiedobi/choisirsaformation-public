@@ -3,8 +3,8 @@
 	if (!window.matchMedia('(max-width:767px)').matches) { return; }
 
 	function glisser(box, parPage, nom) {
-		if (box.children.length <= parPage) { return; }
 		box.classList.add('csf-gl');
+		if (box.children.length <= parPage) { return; }
 		var n = document.createElement('div');
 		n.className = 'csf-nav';
 		n.innerHTML = '<button type="button" aria-label="' + nom + ' précédents">‹</button><span aria-live="polite"></span><button type="button" aria-label="' + nom + ' suivants">›</button>';
@@ -23,7 +23,7 @@
 		maj();
 	}
 
-	document.querySelectorAll('.p2-dgrid').forEach(function (g) { glisser(g, 4, 'Domaines'); });
+	document.querySelectorAll('.p2-dgrid').forEach(function (g) { glisser(g, 6, 'Domaines'); });
 	var vus = [];
 	document.querySelectorAll('.csf-cm').forEach(function (c) {
 		var p = c.parentElement;

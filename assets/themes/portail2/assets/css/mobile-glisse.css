@@ -1,8 +1,8 @@
 /* Mobile seulement : domaines et métiers à glisser, barre d'onglets sans défilement (26/12/2026). */
 .csf-nav{display:none}
 @media (max-width:767px){
-html body:not(#a#b#c#d#e#f) .p2-dgrid.csf-gl{display:grid!important;grid-auto-flow:column;grid-template-columns:none!important;grid-template-rows:repeat(4,auto);grid-auto-rows:auto;grid-auto-columns:88%;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border:0!important;margin-top:16px!important}
-html body:not(#a#b#c#d#e#f) .p2-dgrid.csf-gl>.p2-dcell{scroll-snap-align:start;border:1px solid #E2E2DE!important;border-radius:10px;padding:14px 16px!important;min-height:92px!important;background:#fff;opacity:1!important;transform:none!important}
+html body:not(#a#b#c#d#e#f) .p2-dgrid.csf-gl{display:grid!important;grid-auto-flow:column;grid-template-columns:none!important;grid-template-rows:repeat(3,auto);grid-auto-rows:auto;grid-auto-columns:calc(50% - 4px);gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border:0!important;margin-top:16px!important}
+html body:not(#a#b#c#d#e#f) .p2-dgrid.csf-gl>.p2-dcell{border:1px solid #E2E2DE!important;border-radius:10px;padding:12px!important;min-width:0;min-height:96px!important;background:#fff;opacity:1!important;transform:none!important}
 html body:not(#a#b#c#d#e#f) .csf-car.csf-gl{display:flex!important;flex-wrap:nowrap;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;margin-top:16px!important;padding-bottom:4px}
 html body:not(#a#b#c#d#e#f) .csf-car.csf-gl>.csf-cm{flex:0 0 82%;scroll-snap-align:start;margin:0!important;padding:18px!important;min-height:0!important;opacity:1!important;transform:none!important}
 html body:not(#a#b#c#d#e#f) .csf-car.csf-gl .csf-cm-t,html body:not(#a#b#c#d#e#f) .csf-car.csf-gl .csf-cm-b{display:none!important}
@@ -11,4 +11,12 @@ html body:not(#a#b#c#d#e#f) .csf-car.csf-gl .csf-cm-t,html body:not(#a#b#c#d#e#f
 html body:not(#a#b#c#d#e#f) .csf-nav button{width:40px;height:40px;min-height:0;margin:0;padding:0;border-radius:50%!important;border:1px solid #347454;background:#fff;color:#347454;font-size:18px;line-height:1;cursor:pointer}
 html body:not(#a#b#c#d#e#f) .p2v-tabs .p2v-w{justify-content:space-between;gap:6px}
 html body:not(#a#b#c#d#e#f) .p2v-tabs a{font-size:13px!important}
+}
+/* Domaines : 2 colonnes x 3 lignes par écran. */
+@media (max-width:767px){
+html body:not(#a#b#c#d#e#f) .p2-dgrid.csf-gl>.p2-dcell:nth-child(6n+1){scroll-snap-align:start}
+html body:not(#a#b#c#d#e#f) .p2-dgrid.csf-gl>.p2-dcell>*{overflow-wrap:break-word;hyphens:auto}
+html body:not(#a#b#c#d#e#f) .p2-dgrid.csf-gl>.p2-dcell :is(h2,h3,h4,.p2-name,strong,b){font-size:13px!important;line-height:1.35!important;margin:0 0 6px!important}
+html body:not(#a#b#c#d#e#f) .p2-dgrid.csf-gl>.p2-dcell .p2-count{font-size:11px!important;margin:0!important}
+html body:not(#a#b#c#d#e#f) .p2-dgrid.csf-gl>.p2-dcell :is(svg,.p2-ne){display:none!important}
 }
