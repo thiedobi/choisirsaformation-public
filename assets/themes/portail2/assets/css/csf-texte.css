@@ -1,0 +1,8 @@
+/* Texte d'information des pages (26/12/2026) : colonne centrée et lisible. */
+body .csf-texte.csf-texte { max-width: 848px !important; margin: 0 auto !important; padding: 40px 24px !important; }
+.csf-texte h2 { margin: 0 0 16px; font-size: clamp(1.4rem, 2.4vw, 1.8rem); line-height: 1.25; }
+.csf-texte h3 { margin: 28px 0 8px; font-size: 1.15rem; line-height: 1.3; }
+.csf-texte p, .csf-texte li { line-height: 1.7; }
+.csf-texte ul { margin: 8px 0; padding-left: 20px; }
+body .csf-texte.csf-texte figure { max-width: 520px !important; margin: 24px auto !important; }
+body .csf-texte.csf-texte figure img { width: 100% !important; height: 300px !important; object-fit: cover; object-position: 50% 25%; }
