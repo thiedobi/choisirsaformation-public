@@ -1,2 +1,8 @@
 https://choisirsaformation-public.pages.dev/*
   X-Robots-Tag: noindex
+
+/assets/uploads/*
+  Cache-Control: public, max-age=2592000
+
+/assets/themes/portail2/assets/img/*
+  Cache-Control: public, max-age=2592000
