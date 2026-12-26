@@ -69,7 +69,7 @@
 		bottom: auto; height: 318px;
 		background:
 			linear-gradient(180deg, rgba(6, 26, 19, .18) 0%, rgba(6, 26, 19, .50) 42%, rgba(24,53,38, .95) 100%),
-			url("https://choisirsaformation.com/assets/themes/portail2/assets/img/banniere-orientation-apres-bac-dakar.webp") 75% 10% / cover no-repeat,
+			url("https://choisirsaformation.com/assets/themes/portail2/assets/img/banniere-orientation-dakar-mobile.webp") center 10% / cover no-repeat,
 			#183526;
 		border-radius: 0 0 26px 26px;
 	}

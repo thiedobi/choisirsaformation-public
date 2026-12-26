@@ -1086,7 +1086,7 @@ body > .p2-cmpbar .p2-cmp-open:disabled{background:rgba(255,255,255,.3);color:#E
 .p2-hero .p2-sugg a{color:#fff;border-bottom-color:rgba(255, 255, 255, .45)}
 .p2-hero .p2-sugg a:hover{color:#92C9AD;border-color:#92C9AD}
 @media (max-width: 719px){.p2-hero{color:var(--p2-ink)}.p2-hero::before{background:linear-gradient(180deg, rgba(6, 26, 19, .18) 0%, rgba(6, 26, 19, .50) 42%, rgba(24,53,38, .95) 100%),
-			url("https://choisirsaformation.com/assets/themes/portail2/assets/img/banniere-orientation-apres-bac-dakar.webp") 75% 10% / cover no-repeat,
+			url("https://choisirsaformation.com/assets/themes/portail2/assets/img/banniere-orientation-dakar-mobile.webp") center 10% / cover no-repeat,
 			#183526;border-radius:0 0 26px 26px}.p2-hero::after{font-size:10.5px;color:rgba(255, 255, 255, .8)}.p2-hero .p2-eyebrow{font-size:11px}.p2-hero h1{font-size:33.5px}.p2-hero .p2-searchbar{border-radius:14px;box-shadow:0 14px 34px rgba(12, 30, 22, .22)}.p2-hero .p2-searchbar .p2-btn{font-size:0;border-radius:10px;background:#347454 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.8-3.8'/%3E%3C/svg%3E") center / 22px no-repeat}.p2-hero .p2-quizlink{color:#234D38}.p2-hero .p2-quizlink svg{color:#347454}.p2-hero .p2-quizlink b{color:#234D38}}
 .p2-domsugg{color:var(--p2-ink)}
 .p2-domsugg-t{font-size:11px;color:var(--p2-gray-l)}
