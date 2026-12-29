@@ -87,7 +87,7 @@
 
 /* Symbole du logo en transparence, à droite du fond vert */
 .mk .mk-band.mk-vert{position:relative;overflow:hidden}
-.mk .mk-vert::after{content:"";position:absolute;right:-90px;bottom:-60px;width:480px;height:480px;background:url(https://choisirsaformation.com/assets/themes/portail2/assets/img/symbole.svg) no-repeat center/contain;filter:brightness(0) invert(1);opacity:.07;pointer-events:none}
+.mk .mk-vert::after{content:"";position:absolute;right:-90px;bottom:-60px;width:480px;height:480px;background:url(https://choisirsaformation.com/assets/themes/portail2/assets/img/symbole.svg?v=20261229) no-repeat center/contain;filter:brightness(0) invert(1);opacity:.07;pointer-events:none}
 .mk .mk-vert>.p2-wrap{position:relative;z-index:1}
 @media (max-width:640px){.mk .mk-vert::after{width:280px;height:280px;right:-70px;bottom:-40px}}
 
