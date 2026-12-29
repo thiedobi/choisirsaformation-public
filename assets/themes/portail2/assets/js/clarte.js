@@ -162,7 +162,8 @@
   function psAutoUpdate() {
     if (!PS_AC.built) psAcBuild();
     if (!PS_AC.box || !PS_AC.input) return;
-    var data = window.p2Domaines || [];
+    /* Démo : mots-clés de formations à la place des domaines (29/12/2026). */
+    var data = window.csfDemo ? (window.csfMots || []).map(function (m) { return { nom: m[0], n: m[3] }; }) : (window.p2Domaines || []);
     var q = psFoldJs(PS_AC.input.value.trim());
     if (q.length < 1 || !data.length) { psAcHide(); return; }
     var res = [];
@@ -177,7 +178,7 @@
     });
     if (!res.length) { psAcHide(); return; }
     res.sort(function (x, y) { return y.s - x.s || y.d.n - x.d.n; });
-    var html = '<p class="p2-domsugg-t">Domaines</p>';
+    var html = '<p class="p2-domsugg-t">' + (window.csfDemo ? 'Formations' : 'Domaines') + '</p>';
     res.slice(0, 6).forEach(function (r) {
       html += '<a class="p2-acitem p2-domsugg-it" href="/formations/?q=' + encodeURIComponent(r.d.nom) + '" data-q="' + psEsc(r.d.nom) + '"><span class="p2-acitem-t">' + psEsc(r.d.nom) + '</span></a>';
     });

@@ -6,7 +6,8 @@
 	var vide = document.querySelector('.p2m-vide');
 	function k(s) { return (s || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
 	function run() {
-		var qs = k(q.value.trim()), ns = n.value, filtre = !!(qs || ns), tot = 0;
+		/* Démo : le mot tapé ne filtre pas les fiches ; Entrée mène aux formations (29/12/2026). */
+		var qs = window.csfDemo ? '' : k(q.value.trim()), ns = n.value, filtre = !!(qs || ns), tot = 0;
 		document.querySelectorAll('.az-vue').forEach(function (v) {
 			var vis = 0;
 			v.querySelectorAll('.p2m-i').forEach(function (i) {

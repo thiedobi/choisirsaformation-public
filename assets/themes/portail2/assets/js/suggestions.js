@@ -88,19 +88,22 @@
 			if (ecole) {
 				return [['Établissements', trouver(prep([].map.call(document.querySelectorAll('.clarte-ec-card'), function (c) { return [c.querySelector('h3').textContent, c.getAttribute('href')]; })), q, 7)]];
 			}
+			/* Démo : mots-clés de formations uniquement, ni domaines ni métiers (29/12/2026). */
+			if (window.csfDemo) { return [['Formations', trouver(prep(window.csfMots || []), q, 8)]]; }
 			if (!donnees) { return []; }
 			if (metier) { return [['Métiers', trouver(donnees.metiers, q, 7)]]; }
-			return [['Domaines', trouver(donnees.domaines, q, 4)], ['Métiers', trouver(donnees.metiers, q, 4)], ['Articles', q.length > 2 ? trouver(donnees.articles, q, 2) : []]];
+			/* Démo (29/12/2026) : tout mène à la page Formations, avec le mot affiché. */
+						return [['Domaines', trouver(donnees.domaines, q, 4)], ['Métiers', trouver(donnees.metiers, q, 4)], ['Articles', q.length > 2 ? trouver(donnees.articles, q, 2) : []]];
 		}
 		function afficher() {
 			var q = plat(input.value);
 			if (!q || document.activeElement !== input) { fermer(); return; }
-			if (!ecole && !donnees) { charger().then(function () { if (donnees) { afficher(); } }); return; }
+			if (!ecole && !donnees && !window.csfDemo) { charger().then(function () { if (donnees) { afficher(); } }); return; }
 			var h = ''; choix = []; actif = -1;
 			groupes(q).forEach(function (g) {
 				if (!g[1].length) { return; }
 				h += '<div role="group" aria-label="' + g[0] + '"><span class="csf-sg-t" aria-hidden="true">' + g[0] + '</span>';
-				g[1].forEach(function (o) { h += '<a role="option" aria-selected="false" tabindex="-1" id="' + id + '-' + choix.length + '" href="' + esc(o.url) + '">' + gras(o.nom, q) + '</a>'; choix.push(o); });
+				g[1].forEach(function (o) { h += '<a role="option" aria-selected="false" tabindex="-1" id="' + id + '-' + choix.length + '" href="' + esc(window.csfDemo && !ecole ? '/formations/?q=' + encodeURIComponent(o.nom) : o.url) + '">' + gras(o.nom, q) + '</a>'; choix.push(o); });
 				h += '</div>';
 			});
 			if (!choix.length) { fermer(); return; }
@@ -124,13 +127,32 @@
 		});
 		document.addEventListener('click', function (e) { if (!hote.contains(e.target)) { fermer(); } });
 		/* Nom complet tapé puis Entrée : on ouvre directement la bonne page. */
-		if (form && !ecole) {
+		if (form && !ecole && !window.csfDemo) {
 			window.addEventListener('submit', function (e) {
 				if (e.target !== form || !donnees) { return; }
 				var q = plat(input.value), t = (metier ? [] : donnees.domaines).concat(donnees.metiers).filter(function (o) { return o.cle === q; })[0];
 				if (t) { e.preventDefault(); e.stopPropagation(); location.href = t.url; }
 			}, true);
 		}
+	}
+	/* Démo : toute recherche (bouton ou Entrée) mène aux résultats de la page Formations (29/12/2026). */
+	function versFormations(input) {
+		var v = input && input.value.trim();
+		if (v) { location.href = '/formations/?q=' + encodeURIComponent(v); }
+	}
+	if (window.csfDemo) {
+		var moteur = function (el) { return el.closest('.clarte-frm-hero') || el.id === 'ps-ec-search'; };
+		window.addEventListener('submit', function (e) {
+			var i = e.target.querySelector('input[type="search"]');
+			if (!i || moteur(i)) { return; }
+			e.preventDefault(); e.stopImmediatePropagation(); versFormations(i);
+		}, true);
+		/* Barre de la page Métiers : formulaire sans envoi, on écoute la touche Entrée. */
+		window.addEventListener('keydown', function (e) {
+			var i = e.target;
+			if (e.key !== 'Enter' || !i.matches || !i.matches('input[data-p2m="q"]') || i.getAttribute('aria-activedescendant')) { return; }
+			e.preventDefault(); versFormations(i);
+		}, true);
 	}
 	function init() { document.querySelectorAll('input[type="search"]').forEach(brancher); }
 	if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', init); } else { init(); }
