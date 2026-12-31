@@ -1,0 +1,17 @@
+/* Refonte (31/12/2026) : règles de tout le site public. Police Tissira 1.100, titres en gras. */
+@font-face{font-family:"Tissira";src:url("https://choisirsaformation.com/assets/themes/portail2/assets/fonts/Tissira.woff2") format("woff2");font-style:normal;font-weight:100 900;font-stretch:85% 115%;font-display:swap}
+@font-face{font-family:"Tissira";src:url("https://choisirsaformation.com/assets/themes/portail2/assets/fonts/Tissira-Italique.woff2") format("woff2");font-style:italic;font-weight:100 900;font-stretch:85% 115%;font-display:swap}
+html body:not(#a#b#c),html body:not(#a#b#c) *:not(svg):not(svg *):not(code):not(pre):not(#wpadminbar *){font-family:"Tissira",system-ui,sans-serif!important;font-synthesis:none;font-kerning:normal}
+body:not(#a#b#c#d#e#f) h1,body:not(#a#b#c#d#e#f) h2{font-weight:700!important}
+body:not(#a#b#c#d#e#f) h3,body:not(#a#b#c#d#e#f) h4{font-weight:650!important}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+.rf-page .wp-site-blocks>main+footer,.rf-page .wp-site-blocks>footer{margin-block-start:0!important}
+@media (max-width:899.98px){body.rf-page:has(.rf .bar){padding-bottom:84px}body.rf-page:has(.rf .bar) .p2-rh-btn{display:none}}
+/* En-tête et pied de page */
+@media (min-width:1024px){body:not(#a#b#c) .p2-header .p2-links a{font-size:15px!important}}
+@media (min-width:720px){body:not(#a#b#c) .p2-header .p2-nav-cta{font-size:15px!important;font-weight:600!important}}
+body:not(#a#b#c) .p2-footer h4{font-size:15px!important;color:#fff!important;text-transform:none!important;letter-spacing:0!important;line-height:1.4!important}
+body:not(#a#b#c) .p2-footer :is(ul a,.p2-tagline,.p2-fcontact,.p2-fcontact a){font-size:14px!important;color:#c3d1c8!important}
+body:not(#a#b#c) .p2-footer .p2-tagline{line-height:1.55!important}
+body:not(#a#b#c) .p2-footer :is(.p2-fbottom,.p2-fbottom a){font-size:13px!important;color:#c3d1c8!important}
+body:not(#a#b#c) .p2-footer a:hover{color:#fff!important;text-decoration:underline;text-underline-offset:4px}
