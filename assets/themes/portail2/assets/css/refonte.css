@@ -15,3 +15,8 @@ body:not(#a#b#c) .p2-footer :is(ul a,.p2-tagline,.p2-fcontact,.p2-fcontact a){fo
 body:not(#a#b#c) .p2-footer .p2-tagline{line-height:1.55!important}
 body:not(#a#b#c) .p2-footer :is(.p2-fbottom,.p2-fbottom a){font-size:13px!important;color:#c3d1c8!important}
 body:not(#a#b#c) .p2-footer a:hover{color:#fff!important;text-decoration:underline;text-underline-offset:4px}
+/* Galerie : photo en plein écran, sans recadrage */
+body:not(#a#b#c) .p2-lb{padding:0!important;background:rgba(10,15,12,.96)!important}
+body:not(#a#b#c) .p2-lb-img{width:100vw!important;height:100vh!important;height:100dvh!important;max-width:none!important;max-height:none!important;object-fit:contain!important;border-radius:0!important;box-shadow:none!important}
+body:not(#a#b#c) .p2-lb :is(.p2-lb-x,.p2-lb-nav,.p2-lb-count){background:rgba(0,0,0,.55)!important;z-index:1}
+.rf .p2-gal-item{cursor:zoom-in!important}

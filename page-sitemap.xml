@@ -26,6 +26,16 @@
 		</image:image>
 	</url>
 	<url>
+		<loc>https://choisirsaformation.com/ecoles/</loc>
+		<lastmod>2026-12-31T16:42:41+00:00</lastmod>
+		<image:image>
+			<image:loc>https://choisirsaformation.com/assets/themes/portail2/assets/img/trois-femmes-reunion-ordinateur.webp</image:loc>
+		</image:image>
+		<image:image>
+			<image:loc>https://choisirsaformation.com/assets/themes/portail2/assets/img/batiment-universitaire-cour-jardin.webp</image:loc>
+		</image:image>
+	</url>
+	<url>
 		<loc>https://choisirsaformation.com/contact/</loc>
 		<lastmod>2026-12-31T16:26:56+00:00</lastmod>
 		<image:image>
@@ -53,16 +63,6 @@
 		</image:image>
 		<image:image>
 			<image:loc>https://choisirsaformation.com/assets/themes/portail2/assets/img/diplomee-toge-bibliotheque.webp</image:loc>
-		</image:image>
-	</url>
-	<url>
-		<loc>https://choisirsaformation.com/ecoles/</loc>
-		<lastmod>2026-12-31T16:26:54+00:00</lastmod>
-		<image:image>
-			<image:loc>https://choisirsaformation.com/assets/themes/portail2/assets/img/trois-femmes-reunion-ordinateur.webp</image:loc>
-		</image:image>
-		<image:image>
-			<image:loc>https://choisirsaformation.com/assets/themes/portail2/assets/img/batiment-universitaire-cour-jardin.webp</image:loc>
 		</image:image>
 	</url>
 	<url>
